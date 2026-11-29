@@ -4283,7 +4283,7 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
     // Remember the grade from last time. Delete this try/catch to ask every time.
     try {
       const g = Number(localStorage.getItem(this.DEMO_GRADE_KEY));
-     this.demoGrade = null;   // always ask for the grade first
+      this.demoGrade = null;   // always ask for the grade first
     } catch { }
     this.samplesOpen = true;
   }
