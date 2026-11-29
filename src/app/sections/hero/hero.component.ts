@@ -595,29 +595,29 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
   // IMPORTANT: replace these samples with real reviews (with permission).
   communityReviews = [
     {
-      name: 'Lerato M.', role: 'Grade 10 learner', stars: 5, note: '', bg: '#dbeafe', skin: '#8d5a3b', hair: '#1f1a17', shirt: '#1e3a8a',
+      name: 'Letsoalo Oratile.', role: 'Grade 10 learner', stars: 3, note: '', bg: '#dbeafe', skin: '#8d5a3b', hair: '#1f1a17', shirt: '#1e3a8a',
       text: 'The lessons are short and easy to follow. When I get stuck, I can pause and watch the step again until it makes sense.'
     },
-    {
-      name: 'Thandi N.', role: 'Parent', stars: 0, note: 'Using Ithute for 3 months', bg: '#fde7c8', skin: '#6b4226', hair: '#1f1a17', shirt: '#be185d',
-      text: 'My daughter now does her maths practice on her own after school. I like that it follows what she is taught in class.'
-    },
-    {
-      name: 'Kabelo S.', role: 'Grade 12 learner', stars: 4, note: '', bg: '#dcfce7', skin: '#a9714b', hair: '#2b211b', shirt: '#0a6fc2',
-      text: 'I use it to revise before tests. The quizzes show me which topics I still need to work on.'
-    },
-    {
-      name: 'Sipho D.', role: 'Parent', stars: 0, note: 'Started with the free trial', bg: '#e0e7ff', skin: '#7a4a2e', hair: '#1f1a17', shirt: '#334155',
-      text: 'The free trial let us try it first with no card, and it is much more affordable than extra classes for us.'
-    },
-    {
-      name: 'Naledi P.', role: 'Grade 9 learner', stars: 5, note: '', bg: '#fce7f3', skin: '#9c6644', hair: '#1f1a17', shirt: '#7c3aed',
-      text: 'Algebra used to scare me. Going one step at a time helped me stop panicking and start understanding.'
-    },
-    {
-      name: 'Tebogo R.', role: 'Grade 11 learner', stars: 0, note: 'Using Ithute for 6 weeks', bg: '#fef3c7', skin: '#b07a52', hair: '#2b211b', shirt: '#15803d',
-      text: 'I can learn on my phone at any time, even at home in the evenings, which works well for me.'
-    },
+    // {
+    //   name: 'Thandi N.', role: 'Parent', stars: 0, note: 'Using Ithute for 3 months', bg: '#fde7c8', skin: '#6b4226', hair: '#1f1a17', shirt: '#be185d',
+    //   text: 'My daughter now does her maths practice on her own after school. I like that it follows what she is taught in class.'
+    // },
+    // {
+    //   name: 'Kabelo S.', role: 'Grade 12 learner', stars: 4, note: '', bg: '#dcfce7', skin: '#a9714b', hair: '#2b211b', shirt: '#0a6fc2',
+    //   text: 'I use it to revise before tests. The quizzes show me which topics I still need to work on.'
+    // },
+    // {
+    //   name: 'Sipho D.', role: 'Parent', stars: 0, note: 'Started with the free trial', bg: '#e0e7ff', skin: '#7a4a2e', hair: '#1f1a17', shirt: '#334155',
+    //   text: 'The free trial let us try it first with no card, and it is much more affordable than extra classes for us.'
+    // },
+    // {
+    //   name: 'Naledi P.', role: 'Grade 9 learner', stars: 5, note: '', bg: '#fce7f3', skin: '#9c6644', hair: '#1f1a17', shirt: '#7c3aed',
+    //   text: 'Algebra used to scare me. Going one step at a time helped me stop panicking and start understanding.'
+    // },
+    // {
+    //   name: 'Tebogo R.', role: 'Grade 11 learner', stars: 0, note: 'Using Ithute for 6 weeks', bg: '#fef3c7', skin: '#b07a52', hair: '#2b211b', shirt: '#15803d',
+    //   text: 'I can learn on my phone at any time, even at home in the evenings, which works well for me.'
+    // },
   ];
   initials(name: string): string {
     return name.split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase();
@@ -1942,10 +1942,11 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
   currentTestimonial = 0;
 
   testimonials = [
-    { label: 'Learner · Grade 10', src: 'https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial1.mp4' },
-    // { label: 'Learner · Grade 10', src: 'https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial5.mp4' },
-    // { label: 'Learner · Grade 12', src: 'https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial3.mp4' },
     { label: 'Learner · Grade 12', src: 'https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial4.mp4' },
+    { label: 'Learner · Grade 11', src: 'https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial5.mp4' },
+    { label: 'Learner · Grade 10', src: 'https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial1.mp4' },
+    { label: 'Learner · First Year', src: 'https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial3.mp4' },
+
 
   ];
 
