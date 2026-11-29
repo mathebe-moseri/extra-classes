@@ -1,0 +1,57 @@
+<main class="cm">
+
+  <header class="cm-top">
+    <button type="button" class="cm-back" (click)="goBack()" aria-label="Back to home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    </button>
+    <span class="cm-brand">Ithute Online</span>
+    <button type="button" class="cm-login" (click)="login()">Log in</button>
+  </header>
+
+  <section class="cm-hero">
+    <h1>Hear from our <span>learners</span></h1>
+    <p>Real learners and parents share how Ithute Online has helped them.</p>
+    <div class="cm-stats">
+      <div><strong>1,000+</strong><span>learners</span></div>
+      <div><strong>Gr 7–12</strong><span>CAPS-aligned</span></div>
+      <div><strong>14 days</strong><span>free trial</span></div>
+    </div>
+  </section>
+
+  <section class="cm-section">
+    <h2>Watch their stories</h2>
+    <div class="cm-videos">
+      <figure class="cm-video" *ngFor="let v of videos">
+        <video [src]="v.src + '#t=0.1'" controls playsinline preload="metadata" (play)="onPlay($event)"></video>
+        <figcaption>{{ v.label }}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="cm-section">
+    <h2>What they say</h2>
+    <div class="cm-reviews">
+      <article class="cm-review" *ngFor="let r of reviews">
+        <div class="cm-stars" aria-label="5 out of 5 stars">
+          <svg *ngFor="let s of stars" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>
+        </div>
+        <p class="cm-quote">{{ r.text }}</p>
+        <div class="cm-who">
+          <span class="cm-avatar">{{ initials(r.name) }}</span>
+          <div><strong>{{ r.name }}</strong><span>{{ r.role }}</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cm-cta">
+    <h2>Ready to join them?</h2>
+    <p>Try everything free for 14 days. No card required.</p>
+    <button type="button" class="cm-btn" (click)="startFree()">
+      Start Free for 14 days
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+    <small>R279 per month after the trial · Cancel anytime</small>
+  </section>
+
+</main>

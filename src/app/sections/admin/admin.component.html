@@ -20,7 +20,8 @@
 
     <!-- Learners -->
     <ng-container *ngIf="unlocked">
-      <p *ngIf="notice" class="bg-emerald-50 text-emerald-800 rounded-lg p-3 mb-3 text-sm" role="status">{{ notice }}</p>
+      <p *ngIf="notice" class="bg-emerald-50 text-emerald-800 rounded-lg p-3 mb-3 text-sm" role="status">{{ notice }}
+      </p>
       <p *ngIf="error" class="bg-red-50 text-red-700 rounded-lg p-3 mb-3 text-sm" role="alert">{{ error }}</p>
 
       <input type="search" [(ngModel)]="search" name="search" placeholder="Search by name, email or school"

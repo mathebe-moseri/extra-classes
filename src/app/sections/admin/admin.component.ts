@@ -30,7 +30,7 @@ export class AdminComponent {
   search = '';
   learners: AdminLearner[] = [];
 
-  constructor(private admin: AdminService) {}
+  constructor(private admin: AdminService) { }
 
   unlock() {
     if (!this.keyInput || this.busy) return;

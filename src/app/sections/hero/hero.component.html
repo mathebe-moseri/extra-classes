@@ -1,895 +1,1468 @@
-<div class="mt-14">
+<!-- ============ HERO ============ -->
+<section class="snap h2">
+  <div class="h2-inner">
 
-  <!-- ============ HERO ============ -->
-  <section class="snap relative overflow-hidden px-4 pt-4 pb-4 text-center bg-[#1e3a8a] rounded-b-3xl flex flex-col"
-    style="min-height: calc(100vh - 3.5rem); min-height: calc(100svh - 3.5rem);">
-
-    <!-- symbols, spread across the hero -->
-
-    <span aria-hidden="true" class="subject-zoom absolute font-serif font-bold select-none pointer-events-none"
-      style="--r:-8deg; --delay:0s; top:4%; left:5%; font-size:0.8rem; transform:rotate(-8deg); color:rgba(110,231,183,0.5);">chemistry</span>
-
-    <span aria-hidden="true" class="subject-zoom absolute font-serif font-bold select-none pointer-events-none"
-      style="--r:10deg; --delay:-1.7s; top:12%; right:5%; font-size:0.8rem; transform:rotate(10deg); color:rgba(252,211,77,0.5);">physics</span>
-
-    <span aria-hidden="true" class="subject-zoom absolute font-serif font-bold select-none pointer-events-none"
-      style="--r:-9deg; --delay:-3.3s; top:86%; left:6%; font-size:0.8rem; transform:rotate(-9deg); color:rgba(103,232,249,0.5);">mathematics</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:2%; right:8%; font-size:3rem; transform:rotate(10deg); color:rgba(255,255,255,0.08);">Σ</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:16%; left:30%; font-size:1.5rem; transform:rotate(-5deg); color:rgba(255,255,255,0.08);">e - 1</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:20%; right:4%; font-size:2.5rem; transform:rotate(6deg); color:rgba(255,255,255,0.08);">√</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:27%; left:4%; font-size:3.25rem; transform:rotate(-10deg); color:rgba(255,255,255,0.08);">∫</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:44%; left:8%; font-size:2.5rem; transform:rotate(8deg); color:rgba(255,255,255,0.08);">∞</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:54%; right:5%; font-size:2.75rem; transform:rotate(-6deg); color:rgba(255,255,255,0.08);">x²</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:60%; left:5%; font-size:1.75rem; transform:rotate(-12deg); color:rgba(255,255,255,0.08);">f(x)</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:68%; right:22%; font-size:2.25rem; transform:rotate(9deg); color:rgba(255,255,255,0.08);">Δ</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:74%; left:18%; font-size:2rem; transform:rotate(-7deg); color:rgba(255,255,255,0.08);">cos</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:80%; right:6%; font-size:2.5rem; transform:rotate(7deg); color:rgba(255,255,255,0.08);">±</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:90%; right:28%; font-size:1.75rem; transform:rotate(5deg); color:rgba(229, 212, 24, 0.08);">log</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:34%; left:42%; font-size:1.5rem; transform:rotate(-4deg); color:rgba(255,255,255,0.06);">≤</span>
-    <span aria-hidden="true" class="absolute font-serif select-none pointer-events-none"
-      style="top:48%; left:48%; font-size:1.75rem; transform:rotate(10deg); color:rgba(255,255,255,0.06);">%</span>
-
-    <div class="relative z-10 flex-1 flex flex-col justify-center">
-
-      <svg viewBox="0 0 200 120" class="rise h-[110px] md:h-[140px] mx-auto" role="img"
-        aria-label="Laptop showing a graph" style="--d: .05s">
-        <rect x="30" y="8" width="140" height="84" rx="8" fill="#1f2937" stroke="#9ca3af" stroke-width="3" />
-        <path d="M44 50H156M100 20V80" stroke="#6b7280" stroke-width="1.5" />
-        <path d="M44 50C58 14 72 14 86 50S114 86 128 50 150 22 156 36" fill="none" stroke="#60a5fa" stroke-width="3"
-          stroke-linecap="round" />
-        <circle cx="86" cy="50" r="4" fill="#ef4444" />
-        <path d="M14 100H186L176 112H24Z" fill="#9ca3af" />
-      </svg>
-
-      <div class="rise" style="--d: .15s" *ngIf="!registrationsOpen">
-        <span
-          class="inline-block mt-3 px-3 py-0.5 rounded-full bg-amber-500 text-slate-900 text-[11px] md:text-sm font-bold">
-          Applications CLOSED
-        </span>
-        <p class="mt-2 text-sm md:text-base font-semibold max-w-md mx-auto" style="color: #dbeafe;">
-          Applications are closed for now and will open again soon.
-        </p>
-      </div>
-
-      <h1 class="text-green-300 rise text-white text-3xl md:text-5xl font-bold mt-3 mb-2" style="--d: .25s">
-        Ithute Online
-      </h1>
-
-      <p class="rise !text-blue-500 text-sm md:text-xl max-w-xl mx-auto font-semibold" style="--d: .35s">
-        CAPS-Aligned
-      </p>
-
-      <div class="rise mt-8" style="--d: .5s">
-        <div class="flex flex-row gap-3 max-w-xs sm:max-w-md mx-auto">
-          <button type="button" (click)="openJoin()" class="btn btn-light flex-1">Sign up</button>
-          <button type="button" (click)="openLogin()" class="btn btn-light flex-1">Log in</button>
-        </div>
-        <p (click)="scrollToApply()" class="mt-3 w-full max-w-xs sm:max-w-md mx-auto text-sm text-green-300">
-          Sign up and get FREE 14 days of full access.</p>
-        <button type="button" (click)="openContact('whatsapp')" class="mt-4 text-sm font-semibold underline"
-          style="color: #dbeafe;">
-          Questions? Contact us
-        </button>
-      </div>
-    </div>
-
-    <button type="button" (click)="scrollToAbout()"
-      class="relative z-10 mx-auto mt-4 flex flex-col items-center text-xs font-semibold" style="color: #dbeafe;">
-      What we offer
-      <span class="scroll-cue text-lg leading-none" aria-hidden="true">⌄</span>
+    <button type="button" class="h2-menu-btn" [class.is-open]="menuOpen" (click)="menuOpen = !menuOpen"
+      [attr.aria-expanded]="menuOpen" aria-controls="h2-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
     </button>
-  </section>
+    <!-- ============ MENU POPUP ============ -->
+    <ng-container *ngIf="menuOpen">
+      <div class="jn-backdrop" (click)="menuOpen = false"></div>
 
-  <!-- ============ WHAT WE OFFER ============ -->
-  <section id="about-us" class="screen snap">
-    <div class="card" appReveal>
-      <h2>What we offer</h2>
-      <p class="lead">Online self-service study for Grades 8 - 12 in Mathematics, Physics, Chemistry and more.
-      </p>
+      <div class="jn-card mn-card" role="dialog" aria-modal="true" aria-labelledby="mn-title">
+        <div class="jn-blob" aria-hidden="true"><span></span><span></span></div>
 
-      <ul class="mb-5">
-        <li class="feature">
-          <span class="ico"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="9" />
-              <path d="M10 8l6 4-6 4z" />
-            </svg></span>
-          Video lessons
-        </li>
-        <li class="feature">
-          <span class="ico"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z" />
-            </svg></span>
-          Exercises to practise
-          <span class="live-badge">Available</span>
-        </li>
-        <li class="feature">
-          <span class="ico"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M20 6L9 17l-5-5" />
-            </svg></span>
-          Worked solutions to the exercises
-        </li>
-        <li class="feature">
-          <span class="ico"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8zM14 3v5h5M9 13h6M9 17h6" />
-            </svg></span>
-          Explained solutions to past question papers
-        </li>
-        <li class="feature">
-          <span class="ico"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2a3 3 0 00-3 3v6a3 3 0 006 0V5a3 3 0 00-3-3zM19 10v1a7 7 0 01-14 0v-1M12 18v4M8 22h8" />
-            </svg></span>
-          Oral assessments
-          <span class="live-badge">Available</span>
-        </li>
-      </ul>
-
-      <button type="button" (click)="openTestimonials()" class="btn btn-outline w-full">▶ Hear from our
-        learners</button>
-
-      <p class="text-slate-500 text-sm mt-4">
-        Live or one-on-one classes with a tutor are not included. They are booked and paid for separately.
-      </p>
-    </div>
-  </section>
-
-  <!-- ============ FREE DEMO ============ -->
-  <section id="demo-lesson" class="screen snap" [style.position]="'relative'"
-    [style.z-index]="(topicOpen || subjectOpen) ? 50 : null">
-    <div class="card" appReveal [style.position]="'relative'" [style.overflow]="'visible'"
-      [style.z-index]="(topicOpen || subjectOpen) ? 50 : null">
-      <h2>Free demo lesson</h2>
-      <p class="lead">Watch one lesson, then test yourself.</p>
-
-      <div class="relative aspect-video rounded-2xl overflow-hidden bg-[#1f2937] mb-4">
-        <span class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm">Demo video</span>
-        <iframe class="relative w-full h-full" src="" title="Demo Lesson Video" frameborder="0" loading="lazy"
-          allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
-      </div>
-
-      <!-- Step 1: grade -->
-      <p id="grade-label" class="field-label">Choose your grade</p>
-      <div class="grid grid-cols-5 gap-2 mb-2" role="radiogroup" aria-labelledby="grade-label">
-        <button *ngFor="let g of grades" type="button" role="radio" [attr.aria-checked]="selectedGrade === g"
-          (click)="selectGrade(g)" class="py-3 rounded-xl border-2 font-bold transition-colors" [ngClass]="selectedGrade === g
-            ? 'border-sky-600 bg-sky-50 text-sky-700'
-            : (gradeError ? 'border-red-400 text-slate-700' : 'border-slate-200 text-slate-700 hover:border-sky-300')">
-          {{ g }}
-        </button>
-      </div>
-      <p *ngIf="gradeError" class="mb-3 text-sm font-semibold text-red-600">Please choose your grade first.</p>
-      <div *ngIf="isComingSoon" class="mb-4 p-4 rounded-2xl bg-amber-50 border border-amber-200 text-center">
-        <p class="font-bold text-amber-900">Coming soon</p>
-        <p class="text-sm font-semibold text-amber-900">
-          Grade {{ selectedGrade }} content will be uploaded soon!
-        </p>
-      </div>
-      <div class="mb-2"></div>
-
-      <!-- Step 2: subject (shows once a grade is chosen) -->
-      <ng-container *ngIf="selectedGrade !== null && !isComingSoon">
-        <p id="subject-label" class="field-label">Choose a subject</p>
-
-        <div id="subject-picker" class="mb-4 text-left" [style.position]="'relative'" [style.z-index]="90">
-
-          <!-- The closed dropdown -->
-          <button type="button" (click)="subjectOpen = !subjectOpen" aria-haspopup="listbox"
-            [attr.aria-expanded]="subjectOpen" aria-labelledby="subject-label"
-            class="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl border-2 bg-white text-left font-semibold transition-colors"
-            [ngClass]="subjectError ? 'border-red-400' : (subjectOpen ? 'border-sky-600' : 'border-slate-200 hover:border-sky-300')">
-            <span class="truncate" [ngClass]="selectedSubject ? 'text-slate-900' : 'text-slate-400'">
-              {{ selectedSubject || 'Select a subject' }}
-            </span>
-            <svg class="flex-none w-5 h-5 text-slate-500 transition-transform duration-200"
-              [ngClass]="subjectOpen ? 'rotate-180' : ''" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-          </button>
-
-          <p *ngIf="subjectError && !subjectOpen" class="mt-1 text-sm font-semibold text-red-600">
-            Please choose a subject.
-          </p>
-
-          <!-- The scrollable list -->
-          <ul id="subject-list" style="z-index:100" *ngIf="subjectOpen" role="listbox" aria-labelledby="subject-label"
-            class="absolute left-0 right-0 top-full mt-2 z-30 max-h-48 overflow-y-auto overscroll-contain rounded-xl border-2 border-slate-200 bg-white shadow-2xl">
-            <li *ngFor="let s of subjectsForGrade" role="option" [attr.aria-selected]="selectedSubject === s">
-              <button type="button" (click)="selectSubject(s)"
-                class="w-full flex items-center justify-between gap-3 text-left px-4 py-3 font-semibold border-b border-slate-100 transition-colors"
-                [ngClass]="selectedSubject === s ? 'bg-sky-50 text-sky-700' : 'text-slate-800 hover:bg-slate-50'">
-                <span>{{ s }}</span>
-                <svg *ngIf="selectedSubject === s" class="flex-none w-5 h-5" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M20 6L9 17l-5-5" />
-                </svg>
-              </button>
-            </li>
-          </ul>
-        </div>
-      </ng-container>
-
-      <p *ngIf="!isComingSoon" id="topic-label" class="field-label">Choose a topic</p>
-      <div *ngIf="!isComingSoon" id="topic-picker" class="mb-4 text-left" [style.position]="'relative'"
-        [style.z-index]="60">
-
-        <!-- The closed dropdown -->
-        <button type="button" (click)="topicOpen = !topicOpen" [disabled]="!selectedSubject" aria-haspopup="listbox"
-          [attr.aria-expanded]="topicOpen" aria-labelledby="topic-label"
-          class="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl border-2 bg-white text-left font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-          [ngClass]="topicError ? 'border-red-400' : (topicOpen ? 'border-sky-600' : 'border-slate-200 hover:border-sky-300')">
-          <span class="truncate" [ngClass]="selectedTopic ? 'text-slate-900' : 'text-slate-400'">
-            {{ selectedTopic ? selectedTopicName : (selectedSubject ? 'Select a topic' : 'Choose grade and subject
-            first') }}
-          </span>
-          <svg class="flex-none w-5 h-5 text-slate-500 transition-transform duration-200"
-            [ngClass]="topicOpen ? 'rotate-180' : ''" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M6 9l6 6 6-6" />
+        <button type="button" class="jn-close" (click)="menuOpen = false" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
           </svg>
         </button>
 
-        <p *ngIf="topicError && !topicOpen" class="mt-1 text-sm font-semibold text-red-600">
-          Please choose a topic first.
-        </p>
+        <div class="jn-body">
+          <h2 id="mn-title" class="jn-title">
+            <span>Menu</span>
+          </h2>
+          <svg class="jn-swoosh" viewBox="0 0 120 10" aria-hidden="true">
+            <path d="M2 8C30 1 80 1 118 5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" fill="none" />
+          </svg>
+          <p class="jn-sub">Maths and Science, one step at a time</p>
 
-        <!-- The scrollable list -->
-        <ul id="topic-list" *ngIf="topicOpen" role="listbox" aria-labelledby="topic-label"
-          class="absolute left-0 right-0 top-full mt-2 z-30 max-h-48 overflow-y-auto overscroll-contain rounded-xl border-2 border-slate-200 bg-white shadow-2xl">
-          <li *ngIf="!topics.length" class="px-4 py-3 text-sm font-semibold text-slate-500">Topics for this subject are
-            coming soon.</li>
-          <li *ngFor="let t of topics" role="option" [attr.aria-selected]="selectedTopic === t.id">
-            <button type="button" (click)="selectTopic(t.id)"
-              class="w-full flex items-center justify-between gap-3 text-left px-4 py-3 font-semibold border-b border-slate-100 transition-colors"
-              [ngClass]="selectedTopic === t.id ? 'bg-sky-50 text-sky-700' : 'text-slate-800 hover:bg-slate-50'">
-              <span>{{ t.name }}</span>
-              <svg *ngIf="selectedTopic === t.id" class="flex-none w-5 h-5" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M20 6L9 17l-5-5" />
+          <nav class="mn-list" aria-label="Main menu">
+            <button type="button" class="mn-row" (click)="menuOpen = false; openSamples()">
+              <span class="jn-icon"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.5v13l11-6.5z" />
+                </svg></span>
+              <span class="mn-label">Free demo</span>
+              <svg class="mn-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 6l6 6-6 6" />
               </svg>
             </button>
-          </li>
-        </ul>
-      </div>
 
-      <button *ngIf="!isComingSoon" type="button" (click)="startTopicQuiz()" class="btn btn-primary w-full"
-        [style.position]="'relative'" [style.z-index]="0">Start learning</button>
-    </div>
-  </section>
-
-  <!-- ============ HOW TO APPLY ============ -->
-  <section id="how-to-apply" class="screen snap">
-    <div class="card" appReveal>
-      <h2>How to Join</h2>
-      <p class="note mb-5">Follow the steps, or watch the short video below.</p>
-
-      <ol class="mb-5 text-base md:text-lg">
-        <li class="step"><span class="step-dot">1</span>
-          <p><strong class="text-slate-900">Sign up</strong></p>
-        </li>
-        <li class="step"><span class="step-dot">2</span>
-          <p><strong class="text-slate-900">Check your email (inbox)</strong> for login details.</p>
-        </li>
-        <li class="step"><span class="step-dot">3</span>
-          <p><strong class="text-slate-900">Log in and explore.</strong></p>
-        </li>
-      </ol>
-
-      <div id="apply-video" class="mb-4 bg-[#1f2937] rounded-2xl overflow-hidden">
-        <div class="aspect-video">
-          <video #applyVideo class="w-full h-full object-contain" controls playsinline preload="metadata"
-            title="How to Join SM Remote Extra Classes"
-            src="https://pub-160d390f07564ee9a8c40e86ce875025.r2.dev/testimonial2.mp4"></video>
-        </div>
-      </div>
-
-      <button type="button" (click)="openJoin()" class="btn btn-primary w-full">Start step 1: Sign up</button>
-    </div>
-  </section>
-
-  <!-- ============ SPECIAL REQUEST CLASSES ============ -->
-  <section id="special-classes" class="screen snap">
-    <div class="card" appReveal>
-
-      <h2>Need one-on-one class?</h2>
-      <p class="lead !mb-10 text-sm">Extra help from a live tutor. Just you and the Tutor.</p>
-
-      <!-- Three quick facts in one row -->
-      <div class="flex flex-wrap gap-2 mb-4">
-        <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-bold">👩‍🏫 Live</span>
-        <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-bold">🙋 One-on-one</span>
-      </div>
-
-
-      <!-- Prices -->
-      <div class="space-y-2 mb-3">
-        <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl border-2 border-sky-200 bg-white">
-          <div class="leading-tight">
-            <p class="font-bold text-slate-900">Mon – Fri</p>
-            <p class="text-sm font-semibold text-sky-700">18h00 – 22h00</p>
-          </div>
-          <p class="text-xl font-extrabold text-slate-900">R80<span class="text-xs font-semibold text-slate-500">
-              /hour</span></p>
-        </div>
-        <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl border-2 border-sky-200 bg-white">
-          <div class="leading-tight">
-            <p class="font-bold text-slate-900">Weekends</p>
-            <p class="text-sm font-semibold text-sky-700">14h00 – 17h00</p>
-          </div>
-          <p class="text-xl font-extrabold text-slate-900">R100<span class="text-xs font-semibold text-slate-500">
-              /hour</span></p>
-        </div>
-      </div>
-
-
-      <button type="button" (click)="openBooking()" class="btn btn-primary w-full mt-12">
-        📅 Click here to book your class
-      </button>
-
-    </div>
-
-
-  </section>
-
-  <!-- ============ ONE-ON-ONE BOOKING ============ -->
-  <div *ngIf="showBooking" class="modal-layer" role="dialog" aria-modal="true" aria-labelledby="booking-title">
-    <div class="modal-backdrop" (click)="closeBooking()"></div>
-    <div class="sheet">
-      <button type="button" class="sheet-close" (click)="closeBooking()" aria-label="Close">&times;</button>
-
-      <ng-container *ngIf="!bookingSent; else bookingDone">
-        <h3 id="booking-title" class="mb-1">Book a one-on-one class</h3>
-        <p class="text-sm text-slate-500 mb-4">Pick your date and time. Classes are paid for separately.</p>
-
-        <div class="flex flex-col gap-3">
-          <div>
-            <label class="field-label" for="b-name">Learner name</label>
-            <input id="b-name" [(ngModel)]="bookingName" type="text" autocomplete="name" class="field">
-          </div>
-          <div>
-            <label class="field-label" for="b-wa">Your WhatsApp number</label>
-            <input id="b-wa" [(ngModel)]="bookingWhatsapp" type="tel" inputmode="tel" autocomplete="tel"
-              placeholder="e.g. 076 123 4567" class="field">
-          </div>
-
-          <div class="grid grid-cols-2 gap-3">
-            <div>
-              <label class="field-label" for="b-grade">Grade</label>
-              <select id="b-grade" [(ngModel)]="bookingGrade" class="field">
-                <option value="" disabled>Choose</option>
-                <option *ngFor="let g of bookingGrades" [value]="g">Grade {{ g }}</option>
-              </select>
-            </div>
-            <div>
-              <label class="field-label" for="b-subject">Subject</label>
-              <select id="b-subject" [(ngModel)]="bookingSubject" class="field">
-                <option value="" disabled>Choose</option>
-                <option *ngFor="let s of bookingSubjects" [value]="s">{{ s }}</option>
-              </select>
-            </div>
-          </div>
-
-          <div>
-            <label class="field-label" for="b-topic">Topic(s) you need help with</label>
-            <input id="b-topic" [(ngModel)]="bookingTopic" type="text" maxlength="80"
-              placeholder="e.g. Euclidean Geometry, ..." class="field">
-          </div>
-
-          <div>
-            <p id="b-date-label" class="field-label">Choose a date</p>
-            <button type="button" (click)="calendarOpen = !calendarOpen" aria-haspopup="dialog"
-              [attr.aria-expanded]="calendarOpen" aria-labelledby="b-date-label"
-              class="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl border-2 bg-white text-left font-semibold transition-colors"
-              [ngClass]="calendarOpen ? 'border-sky-600' : 'border-slate-200 hover:border-sky-300'">
-              <span class="truncate" [ngClass]="bookingDate ? 'text-slate-900' : 'text-slate-400'">
-                {{ bookingDate ? bookingDateLabel : 'Select a date' }}
-              </span>
-              <span aria-hidden="true">📅</span>
+            <button type="button" class="mn-row" (click)="menuOpen = false; scrollToAbout()">
+              <span class="jn-icon"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 4L23 10L12 16L1 10Z" />
+                  <path d="M6 13v4c0 1.6 2.7 3 6 3s6-1.4 6-3v-4l-6 3z" />
+                </svg></span>
+              <span class="mn-label">What we offer</span>
+              <svg class="mn-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
             </button>
 
-            <div *ngIf="calendarOpen" class="mt-2 p-3 rounded-2xl border-2 border-slate-200 bg-white">
-              <div class="flex items-center justify-between mb-2">
-                <button type="button" (click)="prevMonth()" [disabled]="!calCanPrev" aria-label="Previous month"
-                  class="w-10 h-10 rounded-full bg-slate-100 font-extrabold text-lg disabled:opacity-30">‹</button>
-                <p class="font-extrabold text-slate-900">{{ calTitle }}</p>
-                <button type="button" (click)="nextMonth()" [disabled]="!calCanNext" aria-label="Next month"
-                  class="w-10 h-10 rounded-full bg-slate-100 font-extrabold text-lg disabled:opacity-30">›</button>
-              </div>
+            <button type="button" class="mn-row" (click)="menuOpen = false; openTestimonials()">
+              <span class="jn-icon"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <circle cx="16" cy="8" r="3" />
+                  <circle cx="8" cy="8" r="3" />
+                  <path d="M8 13c-3 0-6 1.500-6 4.500V19h12v-1.500C14 14.500 11 13 8 13z" />
+                  <path d="M16 13c-.5 0-1 0-1.500.1 1.600 1 2.500 2.500 2.500 4.400V19h5v-1.500c0-3-3-4.500-6-4.500z" />
+                </svg></span>
+              <span class="mn-label">Community</span>
+              <svg class="mn-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
 
-              <div class="grid grid-cols-7 gap-1 mb-1 text-center text-xs font-bold text-slate-500">
-                <span *ngFor="let w of weekdays">{{ w }}</span>
-              </div>
+            <button type="button" class="mn-row" (click)="menuOpen = false; openContact('whatsapp')">
+              <span class="jn-icon"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M4 4h16a2 2 0 012 2v10a2 2 0 01-2 2H9l-5 4v-4a2 2 0 01-2-2V6a2 2 0 012-2z" />
+                </svg></span>
+              <span class="mn-label">Contact us</span>
+              <svg class="mn-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
+          </nav>
 
-              <div class="grid grid-cols-7 gap-1">
-                <ng-container *ngFor="let c of calCells; trackBy: trackCell">
-                  <span *ngIf="!c"></span>
-                  <button *ngIf="c" type="button" [disabled]="c.disabled" (click)="pickDate(c.iso)"
-                    class="h-10 rounded-xl text-sm font-bold transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
-                    [ngClass]="bookingDate === c.iso ? 'bg-sky-600 text-white' : (c.weekend ? 'bg-amber-50 text-amber-900 hover:bg-amber-100' : 'bg-slate-50 text-slate-800 hover:bg-sky-50')">
-                    {{ c.day }}
-                  </button>
-                </ng-container>
-              </div>
+          <button type="button" class="jn-submit" (click)="menuOpen = false; openJoin()">
+            Start Free for 14 days
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
 
-              <p class="mt-2 text-xs font-semibold text-slate-500">Weekdays R80 per hour · Weekends (shaded) R100 per
-                hour</p>
-            </div>
-          </div>
+          <p class="jn-login">
+            Already have a profile?
+            <button type="button" (click)="menuOpen = false; openLogin()">Log in</button>
+          </p>
+        </div>
+      </div>
+    </ng-container>
 
-          <div *ngIf="bookingDate">
-            <p class="field-label">Choose a time <span class="font-normal text-slate-500">(1 hour)</span></p>
-            <div class="grid grid-cols-4 gap-2">
-              <button *ngFor="let t of bookingSlots" type="button" (click)="bookingTime = t; bookingError = ''"
-                class="py-3 rounded-xl border-2 font-bold text-sm transition-colors"
-                [ngClass]="bookingTime === t ? 'border-sky-600 bg-sky-50 text-sky-700' : 'border-slate-200 text-slate-700 hover:border-sky-300'">
-                {{ t }}
-              </button>
-            </div>
-            <p class="mt-2 text-sm font-semibold text-slate-600">R{{ bookingPrice }} per hour</p>
-          </div>
+    <div class="h2-stage">
+      <!-- Photo with the phone preview -->
+      <div class="h2-media">
+        <img class="h2-photo" src="/images/new-hero/classroom-learner-hero.png"
+          alt="A smiling learner in a school uniform using her phone in a classroom" width="1536" height="1024"
+          fetchpriority="high">
+        <!-- <div class="h2-phone" role="button" tabindex="0" aria-label="Try a free demo of the study guide"
+          (click)="openSamples()" (keydown.enter)="openSamples()">
+          <img src="/images/new-hero/phone-lesson-preview.png"
+            alt="Ithute Online lesson playing on a phone: Linear Equations, Lesson 101" width="640" height="887">
+          <span class="h2-play" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="h2-tag" aria-hidden="true">Try a free demo</span>
+        </div> -->
+      </div>
 
-          <div>
-            <p class="field-label">How will you pay?</p>
-            <div class="grid grid-cols-2 gap-2">
-              <button type="button" (click)="bookingPay = 'eft'; bookingError = ''"
-                class="px-3 py-3 rounded-xl border-2 font-bold text-sm text-center transition-colors"
-                [ngClass]="bookingPay === 'eft' ? 'border-sky-600 bg-sky-50 text-sky-700' : 'border-slate-200 text-slate-700 hover:border-sky-300'">
-                🏦 Bank transfer (EFT)
-              </button>
-              <button type="button" (click)="bookingPay = 'online'; bookingError = ''"
-                class="px-3 py-3 rounded-xl border-2 font-bold text-sm text-center transition-colors"
-                [ngClass]="bookingPay === 'online' ? 'border-sky-600 bg-sky-50 text-sky-700' : 'border-slate-200 text-slate-700 hover:border-sky-300'">
-                💳 Online payment
-              </button>
-            </div>
-            <p *ngIf="bookingPay === 'eft'" class="mt-2 text-sm text-slate-600">We will send you the banking details.
-            </p>
-            <p *ngIf="bookingPay === 'online'" class="mt-2 text-sm text-slate-600">We will send you a secure payment
-              link.</p>
-          </div>
+      <!-- Headline -->
+      <div class="h2-copy">
+        <div class="h2-brand">
+          <svg class="h2-logo" viewBox="1 7 30 17" fill="none" aria-hidden="true"> <!-- cap base (navy) -->
+            <path d="M9.15 15V20.6Q15.97 24.6 22.86 20.6V15Z" fill="#1B2A4E" />
+            <!-- cap board (gold) -->
+            <polygon points="15.97,8 30,13.4 15.97,18.9 2,13.4" fill="#8A6A32" />
+            <!-- tassel cord -->
+            <polyline points="15.97,13.4 27.7,14.9 27.7,19.8" stroke="#0E1B33" stroke-width="0.6" stroke-linecap="round"
+              stroke-linejoin="round" fill="none" />
+            <!-- button on top of the cap -->
+            <ellipse cx="15.97" cy="13.4" rx="0.75" ry="0.75" fill="#0E1B33" />
+            <!-- tassel end -->
+            <rect x="26.95" y="19.6" width="1.6" height="3.6" rx="0.6" fill="#0E1B33" />
+          </svg>
+          <span class="h2-brand-name">Ithute Remote</span>
+        </div>
 
-          <div *ngIf="bookingDate && bookingTime"
-            class="p-3 rounded-2xl bg-sky-50 border border-sky-100 text-sm font-semibold text-slate-800">
-            {{ bookingDateLabel }} at {{ bookingTime }} · R{{ bookingPrice }}
-          </div>
+        <p *ngIf="!registrationsOpen" class="h2-closed">Applications CLOSED</p>
 
-          <p *ngIf="bookingError" class="msg-error" role="alert">{{ bookingError }}</p>
+        <h1 class="h2-title">Maths and Science, <span>one step at a time</span></h1>
+        <p class="h2-how">
+          <button type="button" class="h2-proof-link h2-guide" (click)="openSamples()">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
+            </svg>
+            Free Interactive study guide
+          </button>
+          <span class="h2-live">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="6" width="13" height="12" rx="2.5" />
+              <path d="M15 10.5l6-3.5v10l-6-3.5z" />
+            </svg>
+            Live 1-on-1 tutor session once per week
+          </span>
+        </p>
+        <span class="h2-pill">
+          CAPS-aligned · Grades 7 to 12
+        </span>
+      </div>
 
-          <button type="button" (click)="submitBooking()" [disabled]="bookingSending" class="btn btn-primary w-full">
-            {{ bookingSending ? 'Sending...' : 'Send booking request' }}
+    </div>
+
+    <!-- Actions -->
+    <div class="h2-panel">
+      <div class="h2-proof">
+        <div class="h2-avatars" aria-hidden="true">
+          <img src="/images/new-hero/learner-avatar-white.png" alt="">
+          <img src="/images/new-hero/learner-avatar-black.png" alt="">
+          <img src="/images/new-hero/learner-avatar-east-asian.png" alt="">
+        </div>
+        <!-- <span class="h2-more">+23</span> -->
+        <p class="h2-proof-text">Learn alongside learners across different
+          <button type="button" (click)="openTestimonials()" class="h2-proof-link">communities.</button>
+        </p>
+      </div>
+
+      <button type="button" (click)="openJoin()" class="h2-btn h2-btn-primary">
+        Start Free for 14 days
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </button>
+
+      <p class="h2-fine">
+        <strong>No card required</strong>
+        <span>R579 per month · Cancel anytime</span>
+      </p>
+
+      <button type="button" (click)="openLogin()" class="h2-btn h2-btn-outline">Log in</button>
+
+      <p class="h2-contact">
+        Questions? <button type="button" (click)="openContact('whatsapp')" class="h2-link">Contact us</button>
+      </p>
+
+      <button type="button" (click)="scrollToAbout()" class="h2-cue">
+        What we offer
+        <span aria-hidden="true">⌄</span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ START FREE POPUP ============ -->
+<ng-container *ngIf="joinOpen">
+  <div class="jn-backdrop" (click)="closeJoin()"></div>
+
+  <div class="jn-card" role="dialog" aria-modal="true" aria-labelledby="jn-title">
+    <div class="jn-blob" aria-hidden="true"><span></span><span></span></div>
+
+    <button type="button" class="jn-close" (click)="closeJoin()" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+
+    <div class="jn-body">
+      <h2 id="jn-title" class="jn-title">
+        Start your
+        <span>14-day Free Trial</span>
+      </h2>
+      <svg class="jn-swoosh" viewBox="0 0 120 10" aria-hidden="true">
+        <path d="M2 8C30 1 80 1 118 5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" fill="none" />
+      </svg>
+      <p class="jn-sub">CAPS-aligned. Grades 7 to 12</p>
+
+      <div class="ct-done" *ngIf="joinDone">
+        <span class="ct-done-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+        </span>
+        <h2 class="jn-title">You're <span>signed up</span></h2>
+        <p class="jn-sub">Check your email for the next steps.</p>
+        <button type="button" class="jn-submit" (click)="closeJoin()">Done</button>
+      </div>
+
+      <form *ngIf="!joinDone" class="jn-form" (ngSubmit)="submitJoin(jf)" #jf="ngForm" novalidate>
+        <label class="jn-label" for="jn-first">First name(s)</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" />
+            </svg>
+          </span>
+          <input id="jn-first" name="firstName" type="text" [(ngModel)]="join.firstName"
+            placeholder="Your first name(s)" autocomplete="given-name" required>
+        </div>
+
+        <label class="jn-label" for="jn-last">Surname</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" />
+            </svg>
+          </span>
+          <input id="jn-last" name="surname" type="text" [(ngModel)]="join.surname" placeholder="Your surname"
+            autocomplete="family-name" required>
+        </div>
+
+        <label class="jn-label" for="jn-grade">Grade</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 4L23 10L12 16L1 10Z" />
+              <path d="M6 13v4c0 1.6 2.7 3 6 3s6-1.4 6-3v-4l-6 3z" />
+            </svg>
+          </span>
+          <select id="jn-grade" name="grade" [(ngModel)]="join.grade" required>
+            <option [ngValue]="null" disabled>Select a grade</option>
+            <option *ngFor="let g of joinGrades" [ngValue]="g">Grade {{ g }}</option>
+          </select>
+          <svg class="jn-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </div>
+
+        <label class="jn-label" for="jn-school">School name</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l9 5v2H3V7z" />
+              <path d="M5 11h3v8H5zM10.5 11h3v8h-3zM16 11h3v8h-3zM3 20h18v2H3z" />
+            </svg>
+          </span>
+          <input id="jn-school" name="school" type="text" [(ngModel)]="join.school" placeholder="Your school" required>
+        </div>
+
+        <label class="jn-label" for="jn-email">Email</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3 5h18a1 1 0 011 1v.5l-10 6.3L2 6.5V6a1 1 0 011-1z" />
+              <path d="M2 9l10 6.3L22 9v9a1 1 0 01-1 1H3a1 1 0 01-1-1z" />
+            </svg>
+          </span>
+          <input id="jn-email" name="email" type="email" [(ngModel)]="join.email" placeholder="you@example.com"
+            autocomplete="email" required email>
+        </div>
+
+        <p class="jn-error" *ngIf="joinError">{{ joinError }}</p>
+
+        <button type="submit" class="jn-submit" [disabled]="joinSubmitting">
+          {{ joinSubmitting ? 'Creating…' : 'Create Free Profile' }}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </button>
+      </form>
+      <p class="jn-login" *ngIf="!joinDone">
+        Already have a profile?
+        <button type="button" (click)="closeJoin(); openLogin()">Log in</button>
+      </p>
+
+
+    </div>
+  </div>
+</ng-container>
+
+<!-- ============ LOGIN POPUP ============ -->
+<ng-container *ngIf="loginOpen">
+  <div class="jn-backdrop" (click)="closeLogin()"></div>
+
+  <div class="jn-card" role="dialog" aria-modal="true" aria-labelledby="lg-title">
+    <div class="jn-blob" aria-hidden="true"><span></span><span></span></div>
+
+    <button type="button" class="jn-close" (click)="closeLogin()" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+
+    <div class="jn-body">
+      <h2 id="lg-title" class="jn-title">
+        Welcome back,
+        <span>Log in</span>
+      </h2>
+      <svg class="jn-swoosh" viewBox="0 0 120 10" aria-hidden="true">
+        <path d="M2 8C30 1 80 1 118 5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" fill="none" />
+      </svg>
+      <p class="jn-sub">Pick up where you left off</p>
+
+      <form *ngIf="showChangePw" class="jn-form" (ngSubmit)="submitNewPassword()" novalidate>
+        <p class="jn-sub">Choose your own password to continue. Use at least 8 characters.</p>
+
+        <label class="jn-label" for="np-new">New password</label>
+        <div class="jn-field">
+          <input id="np-new" name="newPw" type="password" [(ngModel)]="newPw" autocomplete="new-password" required>
+        </div>
+
+        <label class="jn-label" for="np-confirm">Repeat new password</label>
+        <div class="jn-field">
+          <input id="np-confirm" name="confirmPw" type="password" [(ngModel)]="confirmPw" autocomplete="new-password"
+            required>
+        </div>
+
+        <p class="jn-error" *ngIf="changeError">{{ changeError }}</p>
+
+        <button type="submit" class="jn-submit" [disabled]="!newPw || !confirmPw || changeBusy">
+          {{ changeBusy ? 'Saving…' : 'Save password' }}
+        </button>
+      </form>
+
+      <form *ngIf="!showChangePw" class="jn-form" (ngSubmit)="submitLogin(lf)" #lf="ngForm" novalidate>
+
+        <label class="jn-label" for="lg-email">Email</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3 5h18a1 1 0 011 1v.5l-10 6.3L2 6.5V6a1 1 0 011-1z" />
+              <path d="M2 9l10 6.3L22 9v9a1 1 0 01-1 1H3a1 1 0 01-1-1z" />
+            </svg>
+          </span>
+          <input id="lg-email" name="email" type="email" [(ngModel)]="login.email" placeholder="you@example.com"
+            autocomplete="email" required email>
+        </div>
+
+        <label class="jn-label" for="lg-password">Password</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M6 10V8a6 6 0 1112 0v2h1a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h8V8a4 4 0 10-8 0z" />
+            </svg>
+          </span>
+          <input id="lg-password" name="password" [type]="showLoginPw ? 'text' : 'password'"
+            [(ngModel)]="login.password" placeholder="Your password" autocomplete="current-password" required>
+          <button type="button" class="jn-eye" (click)="showLoginPw = !showLoginPw"
+            [attr.aria-label]="showLoginPw ? 'Hide password' : 'Show password'">
+            <svg *ngIf="!showLoginPw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <svg *ngIf="showLoginPw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M3 3l18 18M10.6 6.1A10.9 10.9 0 0112 5c7 0 11 7 11 7a18 18 0 01-3.2 4M6.5 6.5A18 18 0 001 12s4 7 11 7a10.6 10.6 0 005.5-1.5" />
+              <path d="M9.9 9.9a3 3 0 004.2 4.2" />
+            </svg>
           </button>
         </div>
+
+        <p class="jn-error" *ngIf="loginError">{{ loginError }}</p>
+
+        <button type="submit" class="jn-submit" [disabled]="loginSubmitting">
+          {{ loginSubmitting ? 'Logging in…' : 'Log in' }}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </button>
+      </form>
+
+      <p class="jn-login" *ngIf="!showChangePw">
+        New here?
+        <button type="button" (click)="closeLogin(); openJoin()">Start free for 14 days</button>
+      </p>
+    </div>
+  </div>
+</ng-container>
+
+<!-- ============ CONTACT US POPUP ============ -->
+<ng-container *ngIf="contactOpen">
+  <div class="jn-backdrop" (click)="closeContact()"></div>
+
+  <div class="jn-card" role="dialog" aria-modal="true" aria-labelledby="ct-title">
+    <div class="jn-blob" aria-hidden="true"><span></span><span></span></div>
+
+    <button type="button" class="jn-close" (click)="closeContact()" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+
+    <div class="jn-body">
+
+      <!-- Sent -->
+      <div class="ct-done" *ngIf="contactSent">
+        <span class="ct-done-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+        </span>
+        <h2 class="jn-title">Message <span>sent</span></h2>
+        <p class="jn-sub">
+          Thank you! We will reply
+          {{ contact.method === 'whatsapp' ? 'on WhatsApp' : 'by email' }} as soon as we can.
+        </p>
+        <button type="button" class="jn-submit" (click)="closeContact()">Done</button>
+      </div>
+
+      <!-- Form -->
+      <ng-container *ngIf="!contactSent">
+        <h2 id="ct-title" class="jn-title">
+          Contact
+          <span>Us</span>
+        </h2>
+        <svg class="jn-swoosh" viewBox="0 0 120 10" aria-hidden="true">
+          <path d="M2 8C30 1 80 1 118 5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" fill="none" />
+        </svg>
+        <p class="jn-sub">Send us a message and we will get back to you</p>
+
+        <form class="jn-form" (ngSubmit)="submitContact()" novalidate>
+
+          <label class="jn-label" for="ct-name">Your name</label>
+          <div class="jn-field">
+            <span class="jn-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" />
+              </svg>
+            </span>
+            <input id="ct-name" name="ctName" type="text" [(ngModel)]="contact.name" placeholder="Your name"
+              autocomplete="name">
+          </div>
+
+          <span class="jn-label" id="ct-how">How should we reply?</span>
+          <div class="ct-choice" role="group" aria-labelledby="ct-how">
+            <button type="button" class="ct-opt" [class.is-on]="contact.method === 'whatsapp'"
+              (click)="setContactMethod('whatsapp')">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z" />
+              </svg>
+              WhatsApp
+            </button>
+            <button type="button" class="ct-opt" [class.is-on]="contact.method === 'email'"
+              (click)="setContactMethod('email')">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 5h18a1 1 0 011 1v.5l-10 6.3L2 6.5V6a1 1 0 011-1z" />
+                <path d="M2 9l10 6.3L22 9v9a1 1 0 01-1 1H3a1 1 0 01-1-1z" />
+              </svg>
+              Email
+            </button>
+          </div>
+
+          <ng-container *ngIf="contact.method === 'whatsapp'">
+            <label class="jn-label" for="ct-wa">Your WhatsApp number</label>
+            <div class="jn-field">
+              <span class="jn-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M6.6 3h3l1.5 4-2 1.5a11 11 0 005.4 5.4l1.5-2 4 1.5v3a2 2 0 01-2.2 2A16 16 0 014.6 5.2 2 2 0 016.6 3z" />
+                </svg>
+              </span>
+              <input id="ct-wa" name="ctWhatsapp" type="tel" [(ngModel)]="contact.whatsapp"
+                placeholder="(+27) 82 123 4567" autocomplete="tel">
+            </div>
+          </ng-container>
+
+          <ng-container *ngIf="contact.method === 'email'">
+            <label class="jn-label" for="ct-email">Your email</label>
+            <div class="jn-field">
+              <span class="jn-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 5h18a1 1 0 011 1v.5l-10 6.3L2 6.5V6a1 1 0 011-1z" />
+                  <path d="M2 9l10 6.3L22 9v9a1 1 0 01-1 1H3a1 1 0 01-1-1z" />
+                </svg>
+              </span>
+              <input id="ct-email" name="ctEmail" type="email" [(ngModel)]="contact.email" placeholder="you@example.com"
+                autocomplete="email">
+            </div>
+          </ng-container>
+
+          <label class="jn-label" for="ct-msg">Message</label>
+          <div class="jn-field ct-area">
+            <span class="jn-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M4 4h16a2 2 0 012 2v10a2 2 0 01-2 2H9l-5 4v-4a2 2 0 01-2-2V6a2 2 0 012-2z" />
+              </svg>
+            </span>
+            <textarea id="ct-msg" name="ctMessage" [(ngModel)]="contact.message" placeholder="How can we help?"
+              maxlength="1000"></textarea>
+          </div>
+
+          <p class="jn-error" *ngIf="contactError">{{ contactError }}</p>
+
+          <button type="submit" class="jn-submit" [disabled]="contactSending">
+            {{ contactSending ? 'Sending…' : 'Send Message' }}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </form>
       </ng-container>
 
-      <ng-template #bookingDone>
-        <div class="text-center">
-          <div class="badge-ok" aria-hidden="true">✓</div>
-          <h3 class="!pr-0">Almost done</h3>
-          <p class="text-slate-600 mt-2 mb-5">
-            Your booking request has been sent. We will get back to you on WhatsApp to confirm your class. </p>
-          <button type="button" class="btn btn-soft w-full" (click)="closeBooking()">Close</button>
-        </div>
-      </ng-template>
     </div>
   </div>
+</ng-container>
 
-  <!-- ============ REGISTRATIONS CLOSED ============ -->
-  <div *ngIf="showClosedNotice" class="modal-layer" role="dialog" aria-modal="true" aria-labelledby="closed-title">
-    <div class="modal-backdrop" (click)="closeClosedNotice()"></div>
-    <div class="sheet text-center">
-      <button type="button" class="sheet-close" (click)="closeClosedNotice()" aria-label="Close">&times;</button>
+<!-- ============ FREE SAMPLES POPUP ============ -->
+<ng-container *ngIf="samplesOpen">
+  <div class="jn-backdrop" (click)="closeSamples()"></div>
 
-      <h3 id="closed-title" class="mb-2">Applications are closed</h3>
-      <p class="mb-5 font-medium text-slate-700">
-        Applications are closed for now and will open again soon. Thank you for your interest!
-      </p>
+  <div class="jn-card cp-card" [class.sm-focus]="isFocusTab" [class.qz-card]="sampleTab === 3" role="dialog"
+    aria-modal="true" aria-labelledby="sm-title">
+    <div class="jn-blob" aria-hidden="true"><span></span><span></span></div>
 
-      <button type="button" (click)="closeClosedNotice()" class="btn btn-primary w-full mb-3">Okay</button>
-      <button type="button" (click)="closeClosedNotice(); openContact('whatsapp')" class="btn btn-soft w-full">
-        Questions? Contact us
+    <button type="button" class="jn-close" (click)="closeSamples()" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+
+    <div class="jn-body cp-body">
+      <button type="button" class="pr-back" *ngIf="isFocusTab" (click)="setSampleTab(0)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 6l-6 6 6 6" />
+        </svg>
+        Back
       </button>
-    </div>
-  </div>
-
-  <!-- ============ RESUME PROMPT ============ -->
-  <div *ngIf="showResumePrompt" class="modal-layer" role="dialog" aria-modal="true" aria-labelledby="resume-title">
-    <div class="modal-backdrop" (click)="closeResumePrompt()"></div>
-    <div class="sheet text-center">
-      <button type="button" class="sheet-close" (click)="closeResumePrompt()" aria-label="Close">&times;</button>
-
-      <h3 id="resume-title" class="mb-2">Welcome back!</h3>
-      <p class="mb-1 font-medium text-slate-700">
-        You stopped at question {{ savedQuestionNumber }} of {{ quizQuestions.length }}.
-      </p>
-      <p class="text-sm text-slate-500 mb-5">{{ savedPartName }}</p>
-
-      <button type="button" (click)="resumeQuiz()" class="btn btn-primary w-full mb-3">
-        Resume from question {{ savedQuestionNumber }}
-      </button>
-      <button type="button" (click)="startFresh()" class="btn btn-navy w-full mb-3">
-        Start from the beginning
-      </button>
-      <button type="button" (click)="closeResumePrompt()" class="btn btn-soft w-full">Close</button>
-    </div>
-  </div>
-
-  <!-- ============ NUMBER PATTERNS QUIZ ============ -->
-  <app-number-patterns *ngIf="showNumberPatterns" (closed)="showNumberPatterns = false; returnIfFromDashboard()"
-    (signUp)="showNumberPatterns = false; openJoin()">
-  </app-number-patterns>
-
-  <!-- ============ MEASUREMENT QUIZ ============ -->
-  <app-measurement *ngIf="showMeasurement" (closed)="showMeasurement = false; returnIfFromDashboard()"
-    (signUp)="showMeasurement = false; openJoin()">
-  </app-measurement>
-
-  <!-- ============ ALGEBRA QUIZ ============ -->
-  <app-algebra *ngIf="showAlgebra" (closed)="showAlgebra = false; returnIfFromDashboard()"
-    (signUp)="showAlgebra = false; openJoin()">
-  </app-algebra>
-
-  <!-- ============ SOIL DEGRADATION ============ -->
-  <app-soil-degradation *ngIf="showSoilDegradation" (closed)="showSoilDegradation = false; returnIfFromDashboard()"
-    (signUp)="showSoilDegradation = false; openJoin()">
-  </app-soil-degradation>
-
-  <!-- ============ PHYSICS ============ -->
-  <app-physics *ngIf="showPhysics" [topic]="physicsTopic" (closed)="showPhysics = false; returnIfFromDashboard()"
-    (signUp)="showPhysics = false; openJoin()">
-  </app-physics>
-
-
-  <!-- ============ ORAL ASSESSMENT ============ -->
-  <app-oral-assessment *ngIf="showOral" (closed)="showOral = false; returnIfFromDashboard()">
-  </app-oral-assessment>
-
-  <!-- ============ SEPEDI LITERATURE (temporary) ============ -->
-  <app-sepedi-literature *ngIf="showSepedi" (closed)="showSepedi = false; returnIfFromDashboard()"
-    (signUp)="showSepedi = false; openJoin()">
-  </app-sepedi-literature>
-
-  <!-- ============ QUIZ ============ -->
-  <div *ngIf="showQuiz" class="modal-layer" role="dialog" aria-modal="true" aria-labelledby="quiz-title">
-    <div class="modal-backdrop"></div>
-    <div class="sheet">
-      <button type="button" class="sheet-close" (click)="closeQuiz()" aria-label="Close quiz">&times;</button>
-
-      <h3 id="quiz-title" class="mb-1">Introduction to Trigonometry</h3>
-      <div class="flex flex-wrap items-center gap-2 mb-1 text-sm font-bold">
-        <ng-container *ngFor="let p of parts; let i = index">
-          <span *ngIf="i > 0" class="text-slate-400" aria-hidden="true">→</span>
-          <button type="button" (click)="goToPart(i)" [attr.aria-label]="'Go to Part ' + (i + 1)"
-            class="px-3 py-1 rounded-full cursor-pointer transition-opacity hover:opacity-80"
-            [ngClass]="i < shownPart ? 'bg-emerald-100 text-emerald-700' : (i === shownPart && !showPartBreak ? 'bg-sky-700 !text-white' : 'bg-slate-100 text-slate-500')">
-            <span *ngIf="i < shownPart">✓ </span>Part {{ i + 1 }}
-          </button>
-        </ng-container>
+      <div class="cf-wrap" *ngIf="confetti.length" aria-hidden="true">
+        <span class="cf-piece" *ngFor="let c of confetti" [style.left.%]="c.left" [style.background]="c.color"
+          [style.width.px]="c.size" [style.height.px]="c.size * 1.6" [style.animation-delay.s]="c.delay"
+          [style.animation-duration.s]="c.duration"></span>
       </div>
-      <p *ngIf="!showPartBreak" class="text-sm font-semibold text-sky-700 mb-3">{{ parts[shownPart] }}</p>
+      <div class="lk-toast" *ngIf="lockMsg" role="status" aria-live="polite" (click)="lockMsg = ''">{{ lockMsg }}</div>
+      <h2 id="sm-title" class="jn-title">
+        Try a
+        <span>Free Demo </span>
+      </h2>
+      <svg class="jn-swoosh" viewBox="0 0 120 10" aria-hidden="true">
+        <path d="M2 8C30 1 80 1 118 5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" fill="none" />
+      </svg>
+      <p class="jn-sub">Learn it, practise it, prove it</p>
 
-      <ng-container *ngIf="!showPartBreak">
-        <ng-container *ngFor="let q of [currentQuestion]">
-          <div class="q-in">
+      <!-- Grade picker: shown first -->
+      <div class="gr-pick" *ngIf="demoGrade === null">
+        <p class="gr-q">Which grade are you in?</p>
+        <div class="gr-grid">
+          <button type="button" class="gr-btn" *ngFor="let g of demoGrades" (click)="pickDemoGrade(g)">
+            <small>Grade</small>{{ g }}
+          </button>
+        </div>
+      </div>
 
-            <!-- 1. Question (or a "Learn" heading on intro cards) -->
-            <span *ngIf="isInfoQuestion"
-              class="inline-block mb-2 px-3 py-0.5 rounded-full bg-sky-100 text-sky-700 text-xs font-bold uppercase tracking-wide">Learn</span>
-            <p class="mb-4" [ngClass]="isInfoQuestion ? 'text-xl font-extrabold text-slate-900' : 'font-medium'"
-              [innerHTML]="currentQuestion?.text"></p>
+      <button type="button" class="gr-chip" *ngIf="demoGrade !== null && !isFocusTab" (click)="changeDemoGrade()">
+        Grade {{ demoGrade }} · Change
+      </button>
 
-            <!-- 2. Definition / rules (intro cards only) -->
-            <p *ngIf="isInfoQuestion && currentQuestion.answer"
-              class="mb-4 p-3 rounded-xl bg-sky-100 border-l-4 border-sky-500 text-slate-900 font-semibold whitespace-pre-line text-left">
-              {{ currentQuestion.answer }}
+      <div class="sm-tabs" role="tablist" *ngIf="!isFocusTab && demoGrade !== null">
+        <button type="button" role="tab" *ngFor="let t of demoTabs" [class.is-on]="sampleTab === t.tab"
+          [attr.aria-selected]="sampleTab === t.tab" [class.is-locked]="!canOpen(t.tab)"
+          [attr.aria-disabled]="!canOpen(t.tab)" (click)="setSampleTab(t.tab)">
+          <ng-container [ngSwitch]="t.tab">
+            <svg *ngSwitchCase="0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8 5.5v13l11-6.5z" />
+            </svg>
+            <svg *ngSwitchCase="1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h9" />
+              <path d="M16.500 3.500a2.100 2.100 0 013 3L7 19l-4 1 1-4z" />
+            </svg>
+            <svg *ngSwitchCase="2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="2" width="6" height="12" rx="3" />
+              <path d="M5 11a7 7 0 0014 0M12 18v4" />
+            </svg>
+            <svg *ngSwitchCase="3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5" y="3" width="14" height="18" rx="2" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+            <svg *ngSwitchCase="6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z" />
+              <path d="M14 3v5h5M9 13h6M9 17h6" />
+            </svg>
+            <svg *ngSwitchCase="4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 4h8v5a4 4 0 01-8 0zM8 6H4v1a3 3 0 003 3M16 6h4v1a3 3 0 01-3 3M12 13v4M8 21h8M10 17h4" />
+            </svg>
+          </ng-container>
+          <span>{{ t.label }}</span>
+          <svg class="sm-lock" *ngIf="isLocked(t.tab) || !canOpen(t.tab)" viewBox="0 0 24 24" fill="currentColor"
+            aria-hidden="true">
+            <path
+              d="M6 10V8a6 6 0 1112 0v2h1a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h8V8a4 4 0 10-8 0z" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="pr-head" *ngIf="isFocusTab && demoGrade !== null">
+        <span class="pr-head-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round"><ng-container *ngIf="sampleTab === 1">
+              <path d="M12 20h9" />
+              <path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z" />
+            </ng-container><ng-container *ngIf="sampleTab === 2">
+              <rect x="9" y="2" width="6" height="12" rx="3" />
+              <path d="M5 11a7 7 0 0014 0M12 18v4" />
+            </ng-container><ng-container *ngIf="sampleTab === 3 || sampleTab === 5">
+              <rect x="5" y="3" width="14" height="18" rx="2" />
+              <path d="M9 12l2 2 4-4" />
+            </ng-container></svg>
+        </span>
+        <span class="pr-head-text">
+          <strong>{{ sampleTabs[sampleTab] }}</strong>
+        </span>
+      </div>
+
+      <div class="cp-scroll sm-panel" *ngIf="demoGrade !== null" [class.or-scroll]="sampleTab === 2 || sampleTab === 3">
+
+        <!-- Locked tab: upgrade panel -->
+        <div *ngIf="isLocked(sampleTab)" class="up-panel">
+          <span class="up-lock">🔒</span>
+          <p class="ex-title">{{ sampleTabs[sampleTab] }} is in the full app</p>
+          <p class="sm-note">{{ upsellText[sampleTab] }}</p>
+          <button type="button" class="sm-btn ex-next" (click)="closeSamples(); openJoin()">Start Free for 14
+            days</button>
+          <p class="sm-note">No card required · R579 per month after your trial</p>
+          <button type="button" class="ex-rs-close" (click)="setSampleTab(1)">Back to practice</button>
+        </div>
+
+        <!-- 1. Video lesson -->
+        <!-- Study guide menu: four options -->
+        <div *ngIf="sampleTab === 0 && guideView === 'menu'">
+          <p class="sm-q">{{ demoTitle }}</p>
+          <div class="gd-list">
+            <button type="button" class="gd-card" *ngFor="let o of guideOptions; let i = index"
+              [class.is-locked]="!canOpen(o.tab)" [attr.aria-disabled]="!canOpen(o.tab)"
+              (click)="openGuideOption(o.tab)">
+              <span class="gd-num">{{ isDone(o.tab) ? '✓' : i + 1 }}</span>
+              <span class="gd-text"><b>{{ o.label }}</b><span>{{ o.text }}</span></span>
+              <svg class="gd-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div *ngIf="sampleTab === 0 && guideView === 'watch'">
+          <button type="button" class="gd-back" (click)="guideView = 'menu'">‹ Study guide</button>
+          <p class="sm-q">{{ demoTitle }}</p>
+          <video *ngIf="demoVideoSrc" [src]="demoVideoSrc" controls playsinline preload="metadata"
+            class="sm-video"></video>
+          <p class="sm-note" *ngIf="!demoVideoSrc">Sample lesson video coming soon.</p>
+          <button type="button" class="sm-btn" (click)="completeStep(0, 1)">Next: Learn</button>
+        </div>
+
+        <!-- 2. Practice exercise: lesson, then questions, then results -->
+        <div *ngIf="sampleTab === 1" class="pr">
+
+          <!-- Resume prompt -->
+          <div *ngIf="showExResume" class="pr-center pr-resume">
+            <span class="pr-resume-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </span>
+            <p class="pr-eyebrow">Welcome back</p>
+            <h3 class="pr-h">Pick up where you left off?</h3>
+            <p class="pr-muted">You stopped at {{ exResumeWhere }}.</p>
+            <div class="pr-stack">
+              <button type="button" class="pr-btn" (click)="resumeExercise()">Resume</button>
+              <button type="button" class="pr-btn pr-btn-ghost" (click)="restartExercise()">Start from
+                beginning</button>
+              <button type="button" class="pr-link" (click)="closeExResume()">Close</button>
+            </div>
+          </div>
+
+          <!-- Lesson complete -->
+          <div *ngIf="(exStage === 'next' || exStage === 'wrap') && !showExResume" class="pr-center pr-mid">
+            <p class="pr-eyebrow pr-split">
+              <span>{{ exLesson.title }}</span>
+              <span>Lesson {{ exDoneIndex + 1 }} of {{ lessons.length }}</span>
+            </p>
+            <div class="pr-ring"><strong>{{ exDoneSectionScore }}/{{ exDoneSectionTotal }}</strong><span>correct</span>
+            </div>
+            <h3 class="pr-h pr-h-lg">{{ exDoneHeadline }}</h3>
+            <p class="pr-muted pr-narrow">{{ exDoneMessage }}</p>
+
+            <div class="pr-stats">
+              <div><strong>{{ (exDoneSectionScore / exDoneSectionTotal * 100) | number:'1.0-0'
+                  }}%</strong><span>Questions right</span></div>
+              <div><strong>{{ exStreak }} {{ exStreak === 1 ? 'day' : 'days' }}</strong><span>Days in a row</span></div>
+              <div><strong>+{{ exDoneSectionScore * 10 }}</strong><span>Points earned</span></div>
+            </div>
+
+            <div class="pr-prog">
+              <p><span>Overall progress</span></p>
+              <div class="pr-bar" aria-hidden="true"><span
+                  [style.width.%]="((exDoneIndex + 1) / lessons.length) * 100"></span></div>
+            </div>
+
+            <div class="pr-cta" *ngIf="exStage === 'next'">
+              <!-- 3 out of 3 -->
+              <ng-container *ngIf="exDoneTier === 'perfect'">
+                <button type="button" class="pr-btn" (click)="startNextLesson()">Continue to {{ exLesson.name
+                  }}</button>
+                <button type="button" class="pr-btn pr-btn-ghost" (click)="closeSamples(); openJoin()">Save progress and
+                  unlock quizzes</button>
+              </ng-container>
+
+              <!-- 2 out of 3 -->
+              <ng-container *ngIf="exDoneTier === 'good'">
+                <button type="button" class="pr-btn" (click)="startNextLesson()">Continue to {{ exLesson.name
+                  }}</button>
+                <!-- <button type="button" class="pr-btn pr-btn-ghost" (click)="reviewLesson()">Go over {{ exDoneName }} again</button> -->
+              </ng-container>
+
+              <ng-container *ngIf="exDoneTier === 'retry'">
+                <button type="button" class="pr-btn" (click)="startNextLesson()">Continue to {{ exLesson.name
+                  }}</button>
+              </ng-container>
+
+              <!-- <button type="button" class="pr-link" (click)="closeSamples()">Take a break</button> -->
+            </div>
+
+            <div class="pr-cta" *ngIf="exStage === 'wrap'">
+              <button type="button" class="pr-btn" (click)="showOverall()">See my overall score</button>
+            </div>
+          </div>
+
+          <!-- Lesson -->
+          <div *ngIf="exStage === 'lesson' && !showExResume" class="pr-mid">
+            <p class="pr-eyebrow">{{ exLesson.title }} · Lesson {{ exSection + 1 }} of {{ lessons.length }}</p>
+            <h3 class="pr-h">{{ exLesson.name }}</h3>
+            <div class="pr-def" [innerHTML]="exLesson.definition"></div>
+            <ng-container *ngIf="exLesson.remember.length">
+              <p class="pr-eyebrow">General Rules</p>
+              <ul class="pr-rem pr-rem-bullets">
+                <li *ngFor="let r of exLesson.remember" [innerHTML]="r"></li>
+              </ul>
+            </ng-container>
+            <!-- BODMAS refresher (locked, free trial) -->
+            <div class="bd">
+              <!-- <button type="button" class="bd-toggle" [attr.aria-expanded]="bodmasOpen" (click)="toggleBodmas()">
+                <span>Need a lesson on the BODMAS rule?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true" [class.is-up]="bodmasOpen">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </button> -->
+              <div class="bd-panel" *ngIf="bodmasOpen">
+                <p class="bd-lock">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M6 10V8a6 6 0 1112 0v2h1a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h8V8a4 4 0 10-8 0z" />
+                  </svg>
+                  BODMAS lesson · Free trial
+                </p>
+                <p class="pr-muted">If you need to go back to the BODMAS rule, start your free trial to unlock it.
+                  Already comfortable with it? Carry on below.</p>
+                <button type="button" class="pr-btn" (click)="closeSamples(); openJoin()">Start Free for 14
+                  days</button>
+                <button type="button" class="pr-btn pr-btn-ghost" (click)="bodmasOpen = false">I’m okay,
+                  continue</button>
+              </div>
+            </div>
+
+            <div class="pr-cta">
+              <button type="button" class="pr-btn" (click)="startExQuiz()">Let’s practise</button>
+            </div>
+          </div>
+
+          <!-- Questions -->
+          <div *ngIf="exStage === 'quiz' && !showExResume">
+            <p class="pr-eyebrow">{{ exLesson.title }} · {{ exLesson.name }}</p>
+            <div class="pr-bar" aria-hidden="true">
+              <span [style.width.%]="((exIndex + (exAnswered ? 1 : 0)) / exSectionTotal) * 100"></span>
+            </div>
+            <p class="pr-muted">Question {{ exIndex + 1 }} of {{ exSectionTotal }}</p>
+            <h3 class="pr-q" [innerHTML]="exQuestion.question"></h3>
+            <p class="pr-hint" *ngIf="exQuestion.multi">Select all that apply</p>
+            <p class="pr-hint" *ngIf="exQuestion.hint && !exAnswered">Hint: {{ exQuestion.hint }}</p>
+
+            <!-- One answer (A, B, C, D) -->
+            <div class="pr-opts" *ngIf="!exQuestion.multi">
+              <button type="button" class="pr-opt" *ngFor="let o of exQuestion.options; let i = index"
+                [attr.aria-pressed]="exPicked === i" [class.is-checked]="exPicked === i && !exSubmitted"
+                [class.is-right]="exSubmitted && i === exQuestion.correct"
+                [class.is-wrong]="exSubmitted && exPicked === i && i !== exQuestion.correct"
+                [class.is-dim]="exSubmitted && i !== exPicked && i !== exQuestion.correct" [disabled]="exSubmitted"
+                (click)="pickExOption(i)">
+                <span class="pr-letter">{{ ['A','B','C','D'][i] }}</span>
+                <span class="pr-txt" [innerHTML]="o"></span>
+                <span class="pr-mark ok" *ngIf="exSubmitted && i === exQuestion.correct">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12.5l4.5 4.5L19 7.5" />
+                  </svg>
+                </span>
+                <span class="pr-mark no" *ngIf="exSubmitted && exPicked === i && i !== exQuestion.correct">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+
+            <!-- Tick boxes (more than one answer) -->
+            <div class="pr-opts" *ngIf="exQuestion.multi">
+              <button type="button" class="pr-opt" *ngFor="let o of exQuestion.options; let i = index"
+                [attr.aria-pressed]="exChecked.includes(i)" [class.is-checked]="exChecked.includes(i) && !exSubmitted"
+                [class.is-right]="exSubmitted && exQuestion.answers.includes(i)"
+                [class.is-wrong]="exSubmitted && exChecked.includes(i) && !exQuestion.answers.includes(i)"
+                [class.is-dim]="exSubmitted && !exChecked.includes(i) && !exQuestion.answers.includes(i)"
+                [disabled]="exSubmitted" (click)="toggleEx(i)">
+                <span class="pr-box">
+                  <svg *ngIf="exChecked.includes(i)" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12.5l4.5 4.5L19 7.5" />
+                  </svg>
+                </span>
+                <span class="pr-txt" [innerHTML]="o"></span>
+                <span class="pr-mark ok" *ngIf="exSubmitted && exQuestion.answers.includes(i)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12.5l4.5 4.5L19 7.5" />
+                  </svg>
+                </span>
+                <span class="pr-mark no"
+                  *ngIf="exSubmitted && exChecked.includes(i) && !exQuestion.answers.includes(i)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+
+            <!-- Instant feedback -->
+            <div class="pr-fb" *ngIf="exAnswered" [class.is-ok]="exIsCorrect" [class.is-no]="!exIsCorrect" role="status"
+              aria-live="polite">
+              <b>{{ exIsCorrect ? 'Correct' : 'Not quite' }}</b>
+              <p [innerHTML]="exQuestion.explanation"></p>
+            </div>
+
+            <div class="pr-cta pr-cta-row" *ngIf="hasExSelection">
+              <button type="button" class="pr-info" *ngIf="!exSubmitted" (click)="submitEx()" aria-label="Check answer"
+                title="Check answer">i</button>
+              <button type="button" class="pr-btn" (click)="nextExQuestion()">{{ exNextLabel }}</button>
+            </div>
+          </div>
+
+          <!-- Results -->
+          <div *ngIf="exStage === 'done' && !showExResume" class="pr-center pr-mid">
+            <p class="pr-eyebrow">{{ exLesson.title }} · All lessons</p>
+            <div class="pr-ring"><strong>{{ exScore }}/{{ exTotal }}</strong><span>correct</span></div>
+            <h3 class="pr-h pr-h-lg">{{ exScore === exTotal ? 'Outstanding work' : exScore / exTotal >= 0.6 ? 'Well
+              done' : 'Good effort' }}</h3>
+            <p class="pr-muted pr-narrow">
+              {{ exFinalMessage }}
             </p>
 
-            <!-- Rules, one page at a time (Part 2 intro) -->
-            <div *ngIf="isRulesIntro" class="mb-4">
-              <p class="mb-3 font-semibold text-slate-900">{{ currentQuestion.intro }}</p>
+            <div class="pr-stats">
+              <div><strong>{{ (exScore / exTotal * 100) | number:'1.0-0' }}%</strong><span>Accuracy</span></div>
+              <div><strong>{{ exStreak }} {{ exStreak === 1 ? 'day' : 'days' }}</strong><span>Streak</span></div>
+              <div><strong>+{{ exXp }}</strong><span>XP</span></div>
+            </div>
 
-              <div class="rounded-2xl border border-sky-200 bg-sky-50 overflow-hidden text-center">
-                <!-- Header: rule number and title -->
-                <div class="bg-sky-600 text-white px-4 py-2 flex items-center justify-between text-sm font-bold">
-                  <span>{{ currentQuestion.pageLabel || 'Rule' }} {{ ruleIndex + 1 }} of {{ currentQuestion.rules.length
-                    }}</span>
-                  <span>{{ shownTitle }}</span>
-                </div>
-
-                <!-- Picture -->
-                <div class="p-4 bg-white flex justify-center">
-                  <img [src]="shownImage" [alt]="'Picture for the ' + currentRule.title + ' rule'"
-                    class="w-full max-w-xs max-h-56 object-contain" />
-                </div>
-
-                <!-- The rule itself, big and easy to read -->
-                <p class="px-4 pt-3 pb-3 text-xl md:text-2xl font-extrabold text-slate-900" [innerHTML]="shownText"></p>
-                <p *ngIf="shownFun"
-                  class="mx-4 mb-4 p-3 rounded-xl bg-amber-50 border border-amber-200 text-left text-sm md:text-base font-semibold text-amber-900">
-                  💡 {{ shownFun }}
-                </p>
+            <div class="pr-rv" *ngIf="exWrong.length">
+              <div class="pr-rv-card is-no">
+                <b>Not quite</b>
+                <span [innerHTML]="exWrong[exReview].question"></span>
+                <em [innerHTML]="exWrong[exReview].explanation"></em>
               </div>
-
-              <!-- Progress dots -->
-              <div class="flex justify-center gap-2 mt-4" aria-hidden="true">
-                <span *ngFor="let r of currentQuestion.rules; let i = index" class="h-2.5 rounded-full transition-all"
-                  [ngClass]="i === ruleIndex ? 'w-6 bg-sky-600' : 'w-2.5 bg-slate-300'"></span>
-              </div>
-
-              <!-- Back / Next -->
-              <div class="flex gap-3 mt-4">
-                <button *ngIf="ruleIndex > 0 || showExtra" type="button" (click)="prevRule()"
-                  class="btn btn-soft flex-1">←
-                  Back</button>
-                <button type="button" (click)="nextRule()" class="btn btn-primary flex-1">
-                  {{ nextRuleLabel }}
+              <div class="pr-rv-nav">
+                <button type="button" (click)="prevReview()" [disabled]="exReview === 0" aria-label="Previous question">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 6l-6 6 6 6" />
+                  </svg>
+                </button>
+                <span>Mistake {{ exReview + 1 }} of {{ exWrong.length }}</span>
+                <button type="button" (click)="nextReview()" [disabled]="exReview === exWrong.length - 1"
+                  aria-label="Next question">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 6l6 6-6 6" />
+                  </svg>
                 </button>
               </div>
             </div>
 
-            <!-- 3. Image -->
-            <div *ngIf="currentQuestion?.image" class="mb-4 flex justify-center">
-              <img [src]="currentQuestion.image" alt="Diagram for this question"
-                class="max-w-full max-h-48 md:max-h-80 border border-slate-200 rounded-xl bg-white" />
+            <div class="pr-card">
+              <p class="pr-eyebrow pr-gold">Ithute Remote Premium</p>
+              <h3 class="pr-h">Unlock the full programme</h3>
+              <p class="pr-muted">Oral practice, quizzes and weekly Competitions.</p>
+              <p class="pr-muted">14 days free · No card required · R579 per month after your trial . Cancel anytime</p>
             </div>
+            <button type="button" class="pr-link" *ngIf="!exPerfect" (click)="restartExercise()">Try again</button>
 
-            <!-- 4. Progress -->
-            <p class="text-sm text-slate-500 mb-2">
-              <ng-container *ngIf="isInfoQuestion">Read this first, then answer the questions</ng-container>
-              <ng-container *ngIf="!isInfoQuestion">Question {{ questionNumber }} of {{ scoredTotal }}</ng-container>
-            </p>
-            <div class="h-1.5 rounded-full bg-slate-100 mb-4 overflow-hidden">
-              <div class="h-full bg-emerald-400 transition-all duration-500"
-                [style.width.%]="(questionNumber / scoredTotal) * 100"></div>
+            <div class="pr-cta">
+              <button type="button" class="pr-btn" (click)="completeStep(1, 2)">Next: explain it out loud</button>
+              <button type="button" class="pr-btn pr-btn-ghost" (click)="closeSamples(); openJoin()">Begin your free
+                trial</button>
             </div>
+          </div>
 
-            <!-- Countdown (not shown on intro cards) -->
-            <div *ngIf="!isInfoQuestion" class="mb-4">
-              <div class="flex items-center justify-between text-xs mb-1"
-                [ngClass]="timeLeft <= 5 && !answered ? 'text-red-600' : 'text-slate-500'">
-                <span>⏱ Time left</span>
-                <span>{{ timeLeft }}s</span>
+        </div>
+
+        <!-- 3. Oral demo: scrolling content + fixed buttons -->
+        <div *ngIf="sampleTab === 2 && !isLocked(2)" class="pr or">
+
+          <!-- Intro -->
+          <div *ngIf="oralStage === 'intro'" class="or-stage">
+            <div class="or-body">
+              <p class="pr-eyebrow">Step 2 · Explain it</p>
+              <h3 class="pr-h">This is a speaking space</h3>
+              <div class="pr-def">
+                Here you answer with your <strong class="ex-hl">voice</strong>, not by typing. It is a good way to check
+                that you really understand.
               </div>
-              <div class="h-1.5 rounded-full bg-slate-100 overflow-hidden">
-                <div class="h-full transition-all duration-1000 ease-linear"
-                  [ngClass]="timeLeft <= 5 ? 'bg-red-500' : 'bg-sky-400'"
-                  [style.width.%]="(timeLeft / timeTotal) * 100">
+              <p class="pr-eyebrow">How it works</p>
+              <ul class="pr-rem">
+                <li>1. Listen to the question.</li>
+                <li>2. Tap Speak and say your answer.</li>
+                <li>3. Give an example to show why.</li>
+              </ul>
+              <p class="pr-hint or-gap">There are 2 short questions. Find a quiet place and allow the microphone when
+                your phone asks. You can check and edit the words before you submit.</p>
+              <p class="pr-hint" *ngIf="!oralSttSupported">Voice is not available in this browser, so you will type your
+                answers. For voice, open this page in Chrome or Safari.</p>
+            </div>
+            <div class="or-foot">
+              <button type="button" class="pr-btn" (click)="oralBegin()">Start questions</button>
+              <button type="button" class="pr-btn pr-btn-ghost" (click)="setSampleTab(0)">Not now</button>
+            </div>
+          </div>
+
+          <!-- Question -->
+          <div *ngIf="oralStage === 'ask'" class="or-stage">
+            <div class="or-body">
+              <div class="or-top">
+                <p class="pr-eyebrow">Step 2 · Question {{ oralIndex + 1 }} of {{ oralQuestions.length }}</p>
+                <button type="button" class="or-i" *ngIf="oralTtsSupported" [class.is-on]="oralHearing"
+                  (click)="oralHearAnswer()" aria-label="Hear the answer out loud" title="Hear the answer">i</button>
+              </div>
+              <h3 class="pr-q">{{ oralCurrent.question }}</h3>
+              <p class="pr-hint">{{ oralCurrent.help }}</p>
+
+              <div class="or-box" [class.is-live]="oralListening">
+                <p class="pr-eyebrow">
+                  <span class="or-dot" *ngIf="oralListening" aria-hidden="true"></span>{{ oralListening ? 'Listening…' :
+                  'Your answer' }}
+                </p>
+                <textarea class="or-input" name="oralAnswer" rows="3" [(ngModel)]="oralHeard"
+                  [readonly]="oralListening || !oralCanType"
+                  [placeholder]="oralSttSupported ? 'Tap Speak, then say your answer.' : 'Type your answer here.'"
+                  autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"
+                  aria-label="Your answer"></textarea>
+              </div>
+
+              <p class="pr-hint" *ngIf="oralNote" role="status" aria-live="polite">{{ oralNote }}</p>
+              <button type="button" class="pr-link" *ngIf="oralInReview && oralSttSupported && !oralEditing"
+                (click)="oralEditing = true">Fix a word</button>
+            </div>
+
+            <div class="or-foot">
+              <button type="button" class="pr-btn" [disabled]="oralPrimaryDisabled" (click)="oralPrimary()">
+                {{ oralPrimaryLabel }}
+              </button>
+              <button type="button" class="pr-btn pr-btn-ghost" *ngIf="oralInReview && oralSttSupported"
+                (click)="oralRedo()">
+                Record again
+              </button>
+              <button type="button" class="pr-btn pr-btn-ghost"
+                *ngIf="!(oralInReview && oralSttSupported) && oralTtsSupported" (click)="oralSpeak()">
+                {{ oralSpeaking ? 'Reading the question…' : 'Hear the question' }}
+              </button>
+            </div>
+          </div>
+
+          <!-- Result -->
+          <div *ngIf="oralStage === 'result'" class="or-stage">
+            <div class="or-body pr-center">
+              <p class="pr-eyebrow pr-split">
+                <span>Step 2 · Explain it</span>
+                <span>Oral</span>
+              </p>
+              <div class="pr-ring"><strong>{{ oralScore }}/{{ oralQuestions.length }}</strong><span>correct</span></div>
+              <h3 class="pr-h pr-h-lg">{{ oralHeadline }}</h3>
+              <p class="pr-muted pr-narrow">{{ oralMessage }}</p>
+
+              <div class="pr-rv" *ngFor="let r of oralResults; let i = index">
+                <div class="pr-rv-card" [class.is-ok]="r.gotAnswer" [class.is-no]="!r.gotAnswer">
+                  <b>{{ r.gotAnswer ? 'Correct' : 'Not quite' }} · {{ oralQuestions[i].question }}</b>
+                  <span>You said: “{{ r.heard }}”</span>
+                  <em>{{ oralQuestions[i].model }}</em>
+                  <div class="or-chips">
+                    <small class="or-chip" [class.is-ok]="r.gotAnswer">Answer {{ r.gotAnswer ? '✓' : '✗' }}</small>
+                    <small class="or-chip" [class.is-ok]="r.gotIdea">Explanation {{ r.gotIdea ? '✓' : '✗' }}</small>
+                  </div>
+                  <p class="or-tip" *ngIf="!r.gotIdea">Tip: add an example or a reason to show you really understand.
+                  </p>
                 </div>
               </div>
+
+              <div class="pr-prog">
+                <p><span>Remember</span></p>
+              </div>
+              <ul class="pr-rem or-full">
+                <li><strong>Swap</strong> numbers when you add or multiply: 5 + 2 = 2 + 5. Not when you subtract.</li>
+                <li><strong>Distribute</strong> over + and −: 2(3 + 4) = 2 × 3 + 2 × 4. Not over × or ÷.</li>
+                <li>Zero and one: t + 0 = t and t × 1 = t. You cannot divide by 0.</li>
+              </ul>
+
+              <div class="pr-card">
+                <p class="pr-eyebrow pr-gold">Ithute Remote Premium</p>
+                <h3 class="pr-h">Practise out loud on every topic</h3>
+                <p class="pr-muted">14 days free · No card required · R579 per month after your trial</p>
+                <button type="button" class="pr-btn" (click)="closeSamples(); openJoin()">Begin your free trial</button>
+              </div>
             </div>
 
-            <!-- Multiple choice options -->
-            <div *ngIf="isMcq" class="grid gap-2 mb-4">
-              <button *ngFor="let opt of currentQuestion.options; let i = index" type="button" (click)="chooseOption(i)"
-                [disabled]="answered"
-                class="w-full flex items-center justify-between gap-3 text-left px-4 py-3 rounded-xl border-2 font-semibold transition-colors"
-                [ngClass]="optionClass(i)">
-                <span [innerHTML]="opt"></span>
-
-                <!-- Tick if the selected answer is correct -->
-                <svg *ngIf="revealed && i === selectedOption && isCorrect" class="w-6 h-6 flex-none text-emerald-600"
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
-                  stroke-linejoin="round" aria-label="Correct answer">
-                  <path d="M20 6L9 17l-5-5" />
-                </svg>
-
-                <!-- X if the selected answer is wrong -->
-                <svg *ngIf="revealed && i === selectedOption && !isCorrect" class="w-6 h-6 flex-none text-red-600"
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
-                  stroke-linejoin="round" aria-label="Wrong answer">
-                  <path d="M18 6L6 18M6 6l12 12" />
-                </svg>
-              </button>
-            </div>
-
-            <!-- Typed answer (calculation questions only) -->
-            <ng-container *ngIf="!isInfoQuestion && !isMcq">
-              <label class="field-label" for="quiz-answer">Your answer</label>
-              <input id="quiz-answer" [(ngModel)]="userAnswer" (keyup.enter)="checkAnswer()" type="number"
-                inputmode="decimal" placeholder="e.g. 4.5" class="field mb-4" [disabled]="answered">
-            </ng-container>
-
-            <!-- Feedback (multiple choice and calculations) -->
-            <p *ngIf="feedback" class="mb-4 text-center font-semibold" aria-live="polite"
-              [ngClass]="!revealed ? 'text-slate-600' : (isCorrect ? 'text-emerald-600' : 'text-red-600')"
-              [innerHTML]="feedback"></p>
-
-            <!-- Small "Check answer" link (enabled by admin) -->
-            <div *ngIf="!isInfoQuestion && answersEnabled" class="flex justify-end mb-2">
-              <button type="button" (click)="revealAnswer()" [disabled]="!answersEnabled || !answered || revealed"
-                class="inline-flex items-center gap-1 px-2 py-1.5 rounded-full text-xs font-semibold text-sky-700 hover:bg-sky-50 disabled:opacity-40 disabled:cursor-not-allowed">
-                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M12 11v5M12 8h.01" />
-                </svg>
-                Check answer
-              </button>
-            </div>
-
-            <!-- 5. Buttons -->
-            <div *ngIf="!isRulesIntro" class="flex gap-3">
-              <button *ngIf="!isInfoQuestion && !isMcq" type="button" (click)="checkAnswer()"
-                [disabled]="answered || userAnswer === null" class="btn btn-navy flex-1">Submit answer</button>
-
-              <!-- Small "i" button: shows the answer once an admin enables it -->
-
-
-              <button type="button" (click)="nextQuestion()" [disabled]="!isInfoQuestion && !answered"
-                class="btn btn-primary flex-1">{{ nextLabel }}</button>
+            <div class="or-foot">
+              <button type="button" class="pr-btn" (click)="completeStep(2, 5)">Next: quick quiz</button>
+              <button type="button" class="pr-btn pr-btn-ghost" (click)="oralReset()">Try again</button>
             </div>
           </div>
-        </ng-container>
-      </ng-container>
 
-      <!-- Part complete card with arrow to the next part -->
-      <div *ngIf="showPartBreak" class="text-center py-2 q-in">
-        <div class="ring mx-auto mb-3" [style.--p]="partPercent"
-          [ngClass]="partPercent >= 70 ? 'tone-good' : (partPercent >= 50 ? 'tone-ok' : 'tone-low')">
-          <span>{{ partPercent }}%</span>
         </div>
 
-        <p class="text-lg font-extrabold text-slate-900">Part {{ currentPartNumber }} complete</p>
-        <p class="text-sm text-slate-500 mb-1">
-          {{ partStats[currentPartNumber - 1].correct }} of {{ partStats[currentPartNumber - 1].total }} correct
-        </p>
-        <p class="font-semibold text-slate-700 mb-5">{{ partMessage }}</p>
+        <!-- 3. Oral exercise (old) -->
+        <!-- <div *ngIf="sampleTab === 2">
+          <p class="sm-q">Say this out loud, step by step:</p>
+          <p class="sm-prompt">{{ sample.oral.prompt }}</p>
+          <button type="button" class="sm-btn" (click)="showOralAnswer = !showOralAnswer">
+            {{ showOralAnswer ? 'Hide model answer' : 'Check with the model answer' }}
+          </button>
+          <p class="sm-answer" *ngIf="showOralAnswer">{{ sample.oral.answer }}</p>
+        </div> -->
 
-        <div class="text-left p-3 rounded-2xl bg-sky-50 border border-sky-100 mb-4">
-          <p class="text-xs font-bold uppercase tracking-wide text-sky-700">Up next</p>
-          <p class="font-bold text-slate-900">Part {{ shownPart + 1 }}: {{ parts[shownPart] }}</p>
-          <p class="text-sm text-slate-500">{{ partStats[shownPart].total }} questions</p>
+        <!-- 4. Quiz demo: Variables (dark, timed, feedback only at the end) -->
+        <div *ngIf="sampleTab === 3" class="pr or qz">
+
+          <!-- Intro -->
+          <div *ngIf="qzStage === 'intro'" class="or-stage">
+            <div class="or-body">
+              <p class="pr-eyebrow">Test</p>
+              <h3 class="pr-h">Properties of numbers: the tricky ones</h3>
+              <p class="qz-lead">This is a test, not a lesson. You will not see what was right or wrong until the end.
+              </p>
+              <ul class="qz-rules">
+                <li>5 timed questions, one at a time</li>
+                <li>Tick, type, choose and put steps in order</li>
+                <li>No answers shown until the end</li>
+              </ul>
+              <p class="pr-hint">At the end you get a report showing which skills to work on.</p>
+            </div>
+            <div class="or-foot">
+              <button type="button" class="qz-btn" (click)="qzBegin()">Start the quiz</button>
+              <button type="button" class="qz-btn qz-btn-ghost" (click)="setSampleTab(0)">Not now</button>
+            </div>
+          </div>
+
+          <!-- Question -->
+          <div *ngIf="qzStage === 'ask'" class="or-stage">
+            <div class="qz-top">
+              <div class="qz-meta">
+                <span>Question {{ qzIndex + 1 }} of {{ qzQuestions.length }}</span>
+                <span class="qz-clock" [class.is-low]="qzTimeLeft <= 8">{{ qzTimeLeft }}s</span>
+              </div>
+              <div class="qz-timer"><span [style.width.%]="qzTimePct"></span></div>
+              <div class="qz-dots" aria-hidden="true">
+                <i *ngFor="let q of qzQuestions; let i = index" [class.is-done]="i < qzIndex"
+                  [class.is-now]="i === qzIndex"></i>
+              </div>
+            </div>
+
+            <div class="or-body">
+              <p class="pr-eyebrow">{{ qzCurrent.skill }}</p>
+              <h3 class="pr-q">{{ qzCurrent.q }}</h3>
+              <p class="pr-hint" *ngIf="qzCurrent.type === 'multi'">Tick all that apply.</p>
+              <p class="pr-hint" *ngIf="qzCurrent.type === 'order'">Tap the steps in the order you would do them. Tap a
+                chosen step to undo from there.</p>
+              <p class="pr-hint" *ngIf="qzCurrent.type === 'type'">Type your answer.</p>
+
+              <!-- Choose one -->
+              <div class="qz-opts" *ngIf="qzCurrent.type === 'mc'">
+                <button type="button" class="qz-opt" *ngFor="let o of qzCurrent.options; let i = index"
+                  [class.is-on]="qzPicked === i" (click)="qzPicked = i">
+                  <span class="qz-key">{{ ['A','B','C','D'][i] }}</span>
+                  <span class="pr-txt">{{ o }}</span>
+                </button>
+              </div>
+
+              <!-- Tick all that apply -->
+              <div class="qz-opts" *ngIf="qzCurrent.type === 'multi'">
+                <button type="button" class="qz-opt" *ngFor="let o of qzCurrent.options; let i = index"
+                  [class.is-on]="qzChecked.includes(i)" (click)="qzToggle(i)">
+                  <span class="qz-key">{{ qzChecked.includes(i) ? '✓' : '' }}</span>
+                  <span class="pr-txt">{{ o }}</span>
+                </button>
+              </div>
+
+              <!-- Type it -->
+              <input *ngIf="qzCurrent.type === 'type'" class="qz-input" type="text" [(ngModel)]="qzTyped"
+                autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Your answer"
+                aria-label="Your answer">
+
+              <!-- Put the steps in order -->
+              <ng-container *ngIf="qzCurrent.type === 'order'">
+                <div class="qz-opts">
+                  <button type="button" class="qz-opt" *ngFor="let s of qzCurrent.steps; let i = index"
+                    [class.is-on]="qzOrder.includes(i)" (click)="qzTap(i)">
+                    <span class="qz-key is-round">{{ qzOrder.indexOf(i) + 1 || '' }}</span>
+                    <span class="pr-txt">{{ s }}</span>
+                  </button>
+                </div>
+                <button type="button" class="qz-link" *ngIf="qzOrder.length" (click)="qzOrder = []">Start the steps
+                  again</button>
+              </ng-container>
+            </div>
+
+            <div class="or-foot">
+              <button type="button" class="qz-btn" [disabled]="!qzHasAnswer" (click)="qzLock()">
+                {{ qzIndex < qzQuestions.length - 1 ? 'Lock in and continue' : 'Lock in' }} </button>
+            </div>
+          </div>
+
+          <!-- Before the spoken part -->
+          <div *ngIf="qzStage === 'speakIntro'" class="or-stage">
+            <div class="or-body">
+              <p class="pr-eyebrow">Part 2 · Say it out loud</p>
+              <h3 class="pr-h">Now explain it in your own words</h3>
+              <p class="qz-lead">Three short spoken questions. Say what it means, then give an example. You can check
+                and fix the words before you submit.</p>
+              <ul class="qz-rules">
+                <li>The subject of a formula</li>
+                <li>What a term is</li>
+                <li>How many terms in an expression and in an equation</li>
+              </ul>
+              <p class="pr-hint" *ngIf="!oralSttSupported">Voice is not available in this browser, so you will type your
+                answers.</p>
+            </div>
+            <div class="or-foot">
+              <button type="button" class="qz-btn" (click)="qzStartSpoken()">Start speaking</button>
+              <button type="button" class="qz-btn qz-btn-ghost" (click)="qzSkipSpoken()">Skip to my report</button>
+            </div>
+          </div>
+
+          <!-- Spoken question -->
+          <div *ngIf="qzStage === 'speak'" class="or-stage">
+            <div class="or-body">
+              <p class="pr-eyebrow">Spoken {{ qzSpokenIndex + 1 }} of {{ qzSpoken.length }}</p>
+              <h3 class="pr-q">{{ oralCurrent.question }}</h3>
+              <p class="pr-hint">{{ oralCurrent.help }}</p>
+
+              <div class="or-box" [class.is-live]="oralListening">
+                <p class="pr-eyebrow">
+                  <span class="or-dot" *ngIf="oralListening" aria-hidden="true"></span>{{ oralListening ? 'Listening…' :
+                  'Your answer' }}
+                </p>
+                <textarea class="or-input" rows="3" [(ngModel)]="oralHeard" [readonly]="oralListening || !oralCanType"
+                  [placeholder]="oralSttSupported ? 'Tap Speak, then say your answer.' : 'Type your answer here.'"
+                  autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"
+                  aria-label="Your answer"></textarea>
+              </div>
+
+              <p class="pr-hint" *ngIf="oralNote" role="status" aria-live="polite">{{ oralNote }}</p>
+              <button type="button" class="qz-link" *ngIf="oralInReview && oralSttSupported && !oralEditing"
+                (click)="oralEditing = true">Fix a word</button>
+            </div>
+
+            <div class="or-foot">
+              <button type="button" class="qz-btn" [disabled]="oralPrimaryDisabled" (click)="oralPrimary()">{{
+                oralPrimaryLabel }}</button>
+              <button type="button" class="qz-btn qz-btn-ghost" *ngIf="oralInReview && oralSttSupported"
+                (click)="oralRedo()">Record again</button>
+              <button type="button" class="qz-btn qz-btn-ghost"
+                *ngIf="!(oralInReview && oralSttSupported) && oralTtsSupported" (click)="oralSpeak()">
+                {{ oralSpeaking ? 'Reading the question…' : 'Hear the question' }}
+              </button>
+            </div>
+          </div>
+
+          <!-- Report -->
+          <div *ngIf="qzStage === 'report'" class="or-stage">
+            <div class="or-body">
+              <p class="pr-eyebrow">Your report · Properties of numbers</p>
+              <h3 class="pr-h pr-h-lg">{{ qzMarks }} of {{ qzAnswers.length }} questions right</h3>
+
+              <ng-container *ngIf="qzWeak.length; else allGood">
+                <p class="qz-lead">Skills to work on:</p>
+                <div class="qz-work"><span *ngFor="let w of qzWeak">{{ w }}</span></div>
+              </ng-container>
+              <ng-template #allGood>
+                <p class="qz-lead">No weak spots. You handled the tricky ones.</p>
+              </ng-template>
+
+              <div class="qz-list">
+                <div class="qz-row" *ngFor="let a of qzAnswers" [class.is-ok]="a.ok">
+                  <div class="qz-row-top">
+                    <span class="qz-tick">{{ a.ok ? '✓' : '!' }}</span>
+                    <b>{{ a.skill }}</b>
+                    <em>{{ a.ok ? 'Solid' : 'Work on this' }}</em>
+                  </div>
+                  <p *ngIf="!a.ok"><span class="qz-said">Answer: {{ a.shown }}.</span> {{ a.why }}</p>
+                </div>
+
+                <div class="qz-row" *ngFor="let r of qzSpokenResults; let i = index" [class.is-ok]="r.gotAnswer">
+                  <div class="qz-row-top">
+                    <span class="qz-tick">{{ r.gotAnswer ? '✓' : '!' }}</span>
+                    <b>{{ qzSpoken[i].skill }}</b>
+                    <em>{{ r.gotAnswer ? 'Solid' : 'Work on this' }}</em>
+                  </div>
+                  <p><span class="qz-said">You said: “{{ r.heard }}”</span></p>
+                  <p>{{ qzSpoken[i].model }}</p>
+                  <div class="or-chips">
+                    <small class="or-chip" [class.is-ok]="r.gotAnswer">Key idea {{ r.gotAnswer ? '✓' : '✗' }}</small>
+                    <small class="or-chip" [class.is-ok]="r.gotIdea">Example or detail {{ r.gotIdea ? '✓' : '✗'
+                      }}</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="qz-card-cta">
+                <p class="pr-eyebrow pr-gold">Ithute Remote Premium</p>
+                <h3 class="pr-h">Quizzes that show you what to work on</h3>
+                <p class="pr-muted">14 days free · No card required · R579 per month after your trial</p>
+              </div>
+              <button type="button" class="qz-link" (click)="setSampleTab(0)">Explore other demos</button>
+            </div>
+
+            <div class="or-foot">
+              <button type="button" class="qz-btn" (click)="closeSamples(); openJoin()">Begin your free trial</button>
+              <button type="button" class="qz-btn qz-btn-ghost" (click)="qzReset()">Try again</button>
+            </div>
+          </div>
+
         </div>
 
-        <button type="button" (click)="continueToNextPart()" class="btn btn-primary w-full text-lg">
-          Continue to Part {{ shownPart + 1 }} <span aria-hidden="true">→</span>
-        </button>
+        <!-- Quick quiz (study guide step 4, instant feedback) -->
+        <div *ngIf="sampleTab === 5" class="pr">
+          <div *ngIf="!kqDone">
+            <p class="pr-eyebrow">Step 4 · Quick quiz</p>
+            <div class="pr-bar" aria-hidden="true">
+              <span [style.width.%]="((kqIndex + (kqPicked !== null ? 1 : 0)) / kqQuestions.length) * 100"></span>
+            </div>
+            <p class="pr-muted">Question {{ kqIndex + 1 }} of {{ kqQuestions.length }}</p>
+            <h3 class="pr-q" [innerHTML]="kqQuestion.question"></h3>
+
+            <div class="pr-opts">
+              <button type="button" class="pr-opt" *ngFor="let o of kqQuestion.options; let i = index"
+                [class.is-right]="kqPicked !== null && i === kqQuestion.correct"
+                [class.is-wrong]="kqPicked !== null && kqPicked === i && i !== kqQuestion.correct"
+                [class.is-dim]="kqPicked !== null && i !== kqPicked && i !== kqQuestion.correct"
+                [disabled]="kqPicked !== null" (click)="pickKq(i)">
+                <span class="pr-letter">{{ ['A','B','C','D'][i] }}</span>
+                <span class="pr-txt" [innerHTML]="o"></span>
+              </button>
+            </div>
+
+            <div class="pr-fb" *ngIf="kqPicked !== null" [class.is-ok]="kqPicked === kqQuestion.correct"
+              [class.is-no]="kqPicked !== kqQuestion.correct" role="status" aria-live="polite">
+              <b>{{ kqPicked === kqQuestion.correct ? 'Correct' : 'Not quite' }}</b>
+              <p [innerHTML]="kqQuestion.explanation"></p>
+            </div>
+
+            <div class="pr-cta" *ngIf="kqPicked !== null">
+              <button type="button" class="pr-btn" (click)="nextKq()">{{ kqNextLabel }}</button>
+            </div>
+          </div>
+
+          <div *ngIf="kqDone" class="pr-center pr-mid">
+            <p class="pr-eyebrow">Step 4 · Quick quiz</p>
+            <div class="pr-ring"><strong>{{ kqScore }}/{{ kqQuestions.length }}</strong><span>correct</span></div>
+            <h3 class="pr-h pr-h-lg">{{ kqScore === kqQuestions.length ? 'Well done' : 'Good effort' }}</h3>
+            <p class="pr-muted pr-narrow">Next, see how these ideas show up in a real exam paper.</p>
+            <div class="pr-cta">
+              <button type="button" class="pr-btn" (click)="completeStep(5, 6)">Next: past papers</button>
+              <button type="button" class="pr-btn pr-btn-ghost" (click)="resetKq()">Try again</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Past papers (solved on video) -->
+        <div *ngIf="sampleTab === 6">
+          <p class="sm-q">{{ paper.title }}</p>
+          <p class="sm-note">{{ paper.sub }}</p>
+
+          <div class="pp-video" *ngIf="ppOpen !== null">
+            <video *ngIf="paper.questions[ppOpen].src" [src]="paper.questions[ppOpen].src" controls playsinline
+              preload="metadata"></video>
+            <p class="pp-soon" *ngIf="!paper.questions[ppOpen].src">Solved video coming soon.</p>
+          </div>
+
+          <div class="pp-list">
+            <button type="button" class="pp-row" *ngFor="let q of paper.questions; let i = index"
+              (click)="openPaperQuestion(i)">
+              <span class="pp-icon" [class.is-free]="q.free">
+                <svg *ngIf="q.free" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.5v13l11-6.5z" />
+                </svg>
+                <svg *ngIf="!q.free" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M6 10V8a6 6 0 1112 0v2h1a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h8V8a4 4 0 10-8 0z" />
+                </svg>
+              </span>
+              <span class="pp-text"><b>{{ q.label }}: {{ q.topic }}</b><span>{{ q.time }}</span></span>
+              <span class="pp-tag" *ngIf="q.free">Free</span>
+            </button>
+          </div>
+
+          <button type="button" class="sm-btn" (click)="completeStep(6, 3)">Next: take the test</button>
+        </div>
+
+        <!-- 5. Competition -->
+        <div *ngIf="sampleTab === 4 && !isLocked(4)">
+          <p class="sm-q">Weekly leaderboard</p>
+          <p class="sm-note">Sample only. Real learners compete in their grade each week.</p>
+          <ol class="sm-board">
+            <li *ngFor="let p of sample.board; let i = index">
+              <span class="sm-rank">{{ i + 1 }}</span>
+              <span class="sm-name">{{ p.name }}</span>
+              <span class="sm-pts">{{ p.points }} pts</span>
+            </li>
+          </ol>
+        </div>
+
       </div>
     </div>
   </div>
+</ng-container>
 
-  <!-- ============ QUIZ RESULTS ============ -->
-  <div *ngIf="showQuizCompletedPopup" class="modal-layer" role="dialog" aria-modal="true" aria-labelledby="done-title">
-    <div class="modal-backdrop" (click)="closeQuizCompletedPopup()"></div>
-    <div class="sheet text-center">
-      <button type="button" class="sheet-close" (click)="closeQuizCompletedPopup()" aria-label="Close">&times;</button>
+<!-- ============ COMMUNITY POPUP ============ -->
+<ng-container *ngIf="showTestimonials">
+  <div class="jn-backdrop" (click)="closeTestimonials()"></div>
 
-      <h3 id="done-title" class="mb-3">Quiz results</h3>
+  <div class="jn-card cp-card" role="dialog" aria-modal="true" aria-labelledby="cp-title">
+    <div class="jn-blob" aria-hidden="true"><span></span><span></span></div>
 
-      <!-- Pass / fail badge -->
-      <span class="inline-block px-4 py-1 rounded-full text-sm font-extrabold tracking-wide mb-3"
-        [ngClass]="passed ? 'bg-emerald-100 text-emerald-700' : 'bg-red-100 text-red-700'">
-        {{ passed ? 'PASSED' : 'FAILED' }}
-      </span>
+    <button type="button" class="jn-close" (click)="closeTestimonials()" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
 
-      <!-- Score -->
-      <p class="text-5xl font-extrabold mb-1" [ngClass]="passed ? 'text-emerald-600' : 'text-red-600'">
-        {{ scorePercent }}%
-      </p>
-      <p class="text-lg font-semibold text-slate-700 mb-4">
-        {{ totalCorrect }}/{{ scoredTotal }} = {{ scorePercent }}%
-      </p>
+    <div class="jn-body cp-body">
+      <h2 id="cp-title" class="jn-title">
+        Hear from our
+        <span>Learners</span>
+      </h2>
+      <svg class="jn-swoosh" viewBox="0 0 120 10" aria-hidden="true">
+        <path d="M2 8C30 1 80 1 118 5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" fill="none" />
+      </svg>
+      <p class="jn-sub">How Ithute Remote has helped them</p>
 
-      <!-- Bar with the pass mark -->
-      <div class="relative h-3 rounded-full bg-slate-100 mb-1 overflow-hidden">
-        <div class="h-full transition-all duration-700" [ngClass]="passed ? 'bg-emerald-400' : 'bg-red-400'"
-          [style.width.%]="scorePercent"></div>
-        <div class="absolute top-0 h-full w-0.5 bg-slate-500" [style.left.%]="passMark"></div>
-      </div>
-      <p class="text-xs text-slate-500 mb-4">{{ passMark }}% pass mark</p>
-
-      <!-- Passed / failed questions -->
-      <div class="grid grid-cols-2 gap-3 mb-4">
-        <div class="p-3 rounded-2xl bg-emerald-50">
-          <p class="text-2xl font-extrabold text-emerald-700">{{ totalCorrect }}</p>
-          <p class="text-sm font-semibold text-emerald-800">Questions passed</p>
-        </div>
-        <div class="p-3 rounded-2xl bg-red-50">
-          <p class="text-2xl font-extrabold text-red-700">{{ totalWrong }}</p>
-          <p class="text-sm font-semibold text-red-800">Questions failed</p>
-        </div>
-      </div>
-
-      <!-- Score for each part -->
-      <div class="grid gap-2 mb-4 text-left">
-        <div *ngFor="let p of visibleParts"
-          class="flex items-center justify-between p-3 rounded-xl bg-slate-50 text-sm">
-          <span class="font-semibold text-slate-700">Part {{ p.number }}: {{ p.name }}</span>
-          <span class="font-extrabold text-slate-900">{{ p.correct }}/{{ p.total }}</span>
-        </div>
-      </div>
-
-      <!-- Review (logged-in learners only) -->
-      <ng-container *ngIf="answersEnabled">
-        <div *ngIf="weakParts.length" class="text-left p-3 rounded-2xl bg-amber-50 border border-amber-200 mb-4">
-          <p class="text-xs font-bold uppercase tracking-wide text-amber-800">Work on</p>
-          <p *ngFor="let p of weakParts" class="text-sm font-semibold text-amber-900">
-            Part {{ p.number }}: {{ p.name }} ({{ p.correct }}/{{ p.total }})
-          </p>
-        </div>
-
-        <button type="button" (click)="showReview = !showReview" class="btn btn-soft w-full mb-3">
-          {{ showReview ? 'Hide answers' : 'Review all answers' }}
-        </button>
-
-        <div *ngIf="showReview" class="grid gap-2 mb-4 text-left">
-          <div *ngFor="let a of answerLog; let i = index" class="p-3 rounded-xl text-sm"
-            [ngClass]="a.ok ? 'bg-emerald-50' : 'bg-red-50'">
-            <p class="font-bold text-slate-900 mb-1">{{ i + 1 }}. <span [innerHTML]="a.text"></span></p>
-            <p>Your answer: <strong [innerHTML]="a.given"></strong> {{ a.ok ? '✓' : '✗' }}</p>
-            <p *ngIf="!a.ok">Correct answer: <strong [innerHTML]="a.correct"></strong></p>
-            <p *ngIf="a.explanation" class="text-slate-600 mt-1" [innerHTML]="a.explanation"></p>
+      <div class="cp-scroll">
+        <!-- Video stories -->
+        <div class="cp-video">
+          <video [src]="testimonials[currentTestimonial].src + '#t=0.1'" controls playsinline
+            preload="metadata"></video>
+          <div class="cp-video-bar">
+            <button type="button" (click)="prevTestimonial()" aria-label="Previous video">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M15 6l-6 6 6 6" />
+              </svg>
+            </button>
+            <span>{{ testimonials[currentTestimonial].label }} · {{ currentTestimonial + 1 }}/{{ testimonials.length
+              }}</span>
+            <button type="button" (click)="nextTestimonial()" aria-label="Next video">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
           </div>
         </div>
-      </ng-container>
 
-      <!-- Message -->
-      <p class="mb-5 font-medium text-slate-700">
-        <ng-container *ngIf="passed">
-          Well done! You are above the {{ passMark }}% pass mark. You know your triangles.
-        </ng-container>
-        <ng-container *ngIf="!passed">
-          You need {{ marksNeeded }} correct answers to pass. Practise a little more and try again, you can do it!
-        </ng-container>
-      </p>
+        <!-- Written reviews -->
+        <article class="cp-review" *ngFor="let r of communityReviews">
+          <div class="cp-stars" *ngIf="r.stars" [attr.aria-label]="r.stars + ' out of 5 stars'">
+            <svg *ngFor="let s of stars" viewBox="0 0 24 24" [class.is-off]="s > r.stars" fill="currentColor">
+              <path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z" />
+            </svg>
+          </div>
+          <p class="cp-quote">{{ r.text }}</p>
+          <div class="cp-who">
+            <span class="cp-avatar" [style.background]="r.bg">
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+                <path d="M5 40c0-8.5 6-13.5 15-13.5S35 31.500 35 40z" [attr.fill]="r.shirt" />
+                <circle cx="20" cy="16" r="7.500" [attr.fill]="r.skin" />
+                <path d="M12 15c-.5-5.500 3-9 8-9s8.500 3.500 8 9c-1.800-3-4.500-4-8-4s-6.200 1-8 4z"
+                  [attr.fill]="r.hair" />
+              </svg>
+            </span>
+            <div><strong>{{ r.name }}</strong><span>{{ r.role }}</span><span class="cp-note" *ngIf="r.note">{{ r.note
+                }}</span></div>
+          </div>
+        </article>
+      </div>
 
-      <button type="button" (click)="retryQuiz()" class="btn btn-navy w-full mb-3">Try again</button>
-      <button *ngIf="answersEnabled" type="button" (click)="closeQuizCompletedPopup(); goDashboard()"
-        class="btn btn-primary w-full mb-3">Back to my dashboard</button>
-      <button type="button" (click)="closeQuizCompletedPopup(); openJoin()" class="btn btn-primary w-full mb-3">
-        Sign up to keep learning
+      <button type="button" class="jn-submit cp-cta" (click)="closeTestimonials(); openJoin()">
+        Start Free for 14 days
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
       </button>
-      <button type="button" (click)="closeQuizCompletedPopup()" class="btn btn-soft w-full">Close</button>
     </div>
   </div>
-
-  <!-- ============ TESTIMONIALS ============ -->
-  <div *ngIf="showTestimonials" class="modal-layer" role="dialog" aria-modal="true" aria-labelledby="testi-title">
-    <div class="modal-backdrop" (click)="closeTestimonials()"></div>
-    <div class="sheet sheet-dark">
-      <button type="button" class="sheet-close" (click)="closeTestimonials()" aria-label="Close">&times;</button>
-
-      <h3 id="testi-title">Testimonials</h3>
-      <p class="text-sm text-gray-300 mb-3">{{ currentTestimonial + 1 }} of {{ testimonials.length }}</p>
-
-      <div class="h-60 md:h-96 rounded-2xl overflow-hidden flex items-center justify-center bg-[#111827]">
-        <video *ngIf="testimonials[currentTestimonial].src" class="w-full h-full object-contain" controls playsinline
-          preload="metadata" [src]="testimonials[currentTestimonial].src"></video>
-        <span *ngIf="!testimonials[currentTestimonial].src" class="text-gray-400">Video coming soon</span>
-      </div>
-
-      <div class="flex items-center justify-between mt-5">
-        <button type="button" (click)="prevTestimonial()" aria-label="Previous testimonial"
-          class="w-12 h-12 rounded-full bg-emerald-400 text-slate-900 font-extrabold text-xl">‹</button>
-        <span class="text-sm">{{ testimonials[currentTestimonial].label }}</span>
-        <button type="button" (click)="nextTestimonial()" aria-label="Next testimonial"
-          class="w-12 h-12 rounded-full bg-emerald-400 text-slate-900 font-extrabold text-xl">›</button>
-      </div>
-
-      <div class="grid grid-cols-4 gap-2 mt-4">
-        <button *ngFor="let t of testimonials; let i = index" type="button" (click)="selectTestimonial(i)"
-          class="h-11 rounded-xl text-sm font-bold transition-colors"
-          [ngClass]="i === currentTestimonial ? 'bg-emerald-400 text-slate-900' : 'bg-[#374151] text-gray-300'">
-          {{ i + 1 }}
-        </button>
-      </div>
-    </div>
-  </div>
-</div>
+</ng-container>
