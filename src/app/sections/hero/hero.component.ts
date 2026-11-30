@@ -819,7 +819,8 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   scrollToAbout() {
-    smoothScrollToId('about-us');
+    const el = document.getElementById('about-us');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   async copyAccount() {
