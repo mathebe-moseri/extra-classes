@@ -1,5 +1,6 @@
-import { Component, AfterViewInit, ElementRef } from '@angular/core';
+import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-about-us',
@@ -8,37 +9,16 @@ import { CommonModule } from '@angular/common';
   templateUrl: './about-us.component.html',
   styleUrl: './about-us.component.css'
 })
-export class AboutUSComponent implements AfterViewInit {
+export class AboutUSComponent {
 
-  registrationsOpen = true;
+  constructor(private router: Router) { }
 
-  constructor(private el: ElementRef) { }
-
-  ngAfterViewInit(): void {
-    const elements = this.el.nativeElement.querySelectorAll('[data-animate]');
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const delay = entry.target.getAttribute('data-delay');
-            if (delay) {
-              setTimeout(() => {
-                entry.target.classList.add('active');
-              }, Number(delay));
-            } else {
-              entry.target.classList.add('active');
-            }
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      {
-        threshold: 0.15
-      }
-    );
-
-    elements.forEach((el: HTMLElement) => observer.observe(el));
+  // The hero component watches these query parameters and opens the popup
+  openJoin() {
+    this.router.navigate([], { queryParams: { join: 1 }, queryParamsHandling: 'merge' });
   }
 
+  openContact() {
+    this.router.navigate([], { queryParams: { contact: 1 }, queryParamsHandling: 'merge' });
+  }
 }

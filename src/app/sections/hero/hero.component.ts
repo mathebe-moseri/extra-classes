@@ -335,10 +335,10 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
     // Coming back from the Community page: open the popup they asked for
     this.route.queryParamMap.subscribe(p => {
       const wantsJoin = p.get('join');
-      const wantsLogin = p.get('login');
-      if (!wantsJoin && !wantsLogin) return;
-      this.router.navigate([], { queryParams: { join: null, login: null }, queryParamsHandling: 'merge', replaceUrl: true });
-      if (wantsJoin) this.openJoin(); else this.openLogin();
+     const wantsLogin = p.get('login'); const wantsContact = p.get('contact');
+     if (!wantsJoin && !wantsLogin && !wantsContact) return;
+      this.router.navigate([], { queryParams: { join: null, login: null, contact: null }, queryParamsHandling: 'merge', replaceUrl: true });
+      if (wantsJoin) this.openJoin(); else if (wantsContact) this.openContact('whatsapp'); else this.openLogin();
     });
 
     // Still works for /?quiz=types typed in the address bar
@@ -587,7 +587,7 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
   joinError = '';
   joinGrades = [7, 8, 9, 10, 11, 12];   // separate from `grades`, which the demo dropdown uses
   joinSubjects = ['Mathematics', 'Physics', 'Chemistry'];
-  join = { firstName: '', surname: '', grade: null as number | null, subject: '', school: '', email: '' };
+  join = { firstName: '', surname: '', grade: null as number | null, subject: '', school: '', email: '', cell: '' };
   joinDone = false;   // true after a successful sign-up
   /* ---------------- COMMUNITY POPUP: written reviews ---------------- */
   stars = [1, 2, 3, 4, 5];
@@ -767,6 +767,12 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
     this.joinError = '';
     this.joinSubmitting = true;
 
+   if (this.join.cell.trim() && this.join.cell.replace(/\D/g, '').length < 10) {
+      this.joinError = 'Please enter a valid cellphone number, or leave it blank.';
+      this.joinSubmitting = false;
+      return;
+    }
+
     this.learnerApi.addLearner({
       LearnerFirstName: this.join.firstName.trim(),
       LearnerSurname: this.join.surname.trim(),
@@ -774,7 +780,8 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
       Email: this.join.email.trim(),
       SchoolName: this.join.school.trim(),
       ParentFullName: '',
-      ParentCell: ''
+     ParentCell: '',
+      LearnerCell: this.join.cell.trim()
     }).subscribe({
       next: (res: any) => {
         this.joinSubmitting = false;
@@ -783,7 +790,7 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
           return;
         }
         this.joinDone = true;
-        this.join = { firstName: '', surname: '', grade: null, subject: '', school: '', email: '' };
+        this.join = { firstName: '', surname: '', grade: null, subject: '', school: '', email: '', cell: '' };
       },
       error: () => {
         this.joinSubmitting = false;

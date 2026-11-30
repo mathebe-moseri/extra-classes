@@ -2,6 +2,33 @@
 <section class="snap h2">
   <div class="h2-inner">
 
+    <!-- ============ TOP NAV (large screens only, see CSS) ============ -->
+<header class="h2-topnav">
+  <div class="h2-topnav-brand">
+    <svg viewBox="1 7 30 17" fill="none" aria-hidden="true">
+      <path d="M9.15 15V20.6Q15.97 24.6 22.86 20.6V15Z" fill="#1B2A4E" />
+      <polygon points="15.97,8 30,13.4 15.97,18.9 2,13.4" fill="#8A6A32" />
+      <polyline points="15.97,13.4 27.7,14.9 27.7,19.8" stroke="#0E1B33" stroke-width="0.6" stroke-linecap="round"
+        stroke-linejoin="round" fill="none" />
+      <ellipse cx="15.97" cy="13.4" rx="0.75" ry="0.75" fill="#0E1B33" />
+      <rect x="26.95" y="19.6" width="1.6" height="3.6" rx="0.6" fill="#0E1B33" />
+    </svg>
+    <span>Ithute Remote</span>
+  </div>
+
+  <nav class="h2-topnav-links" aria-label="Main">
+    <button type="button" (click)="openSamples()">Free demo</button>
+    <button type="button" (click)="scrollToAbout()">What we offer</button>
+    <button type="button" (click)="openTestimonials()">Community</button>
+    <button type="button" (click)="openContact('whatsapp')">Contact us</button>
+  </nav>
+
+  <div class="h2-topnav-actions">
+    <button type="button" class="h2-btn h2-btn-outline" (click)="openLogin()">Log in</button>
+    <button type="button" class="h2-btn h2-btn-primary" (click)="openJoin()">Start Free for 14 days</button>
+  </div>
+</header>
+
     <button type="button" class="h2-menu-btn" [class.is-open]="menuOpen" (click)="menuOpen = !menuOpen"
       [attr.aria-expanded]="menuOpen" aria-controls="h2-menu" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -298,6 +325,17 @@
           </span>
           <input id="jn-email" name="email" type="email" [(ngModel)]="join.email" placeholder="you@example.com"
             autocomplete="email" required email>
+        </div>
+
+  <label class="jn-label" for="jn-cell">Cellphone number</label>
+        <div class="jn-field">
+          <span class="jn-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.6 3h3l1.5 4-2 1.5a11 11 0 005.4 5.4l1.5-2 4 1.5v3a2 2 0 01-2.2 2A16 16 0 014.6 5.2 2 2 0 016.6 3z" />
+            </svg>
+          </span>
+          <input id="jn-cell" name="cell" type="tel" [(ngModel)]="join.cell" placeholder="(+27) 82 123 4567"
+            autocomplete="tel">
         </div>
 
         <p class="jn-error" *ngIf="joinError">{{ joinError }}</p>
