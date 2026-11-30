@@ -19,7 +19,6 @@
   box-sizing: border-box;
   height: 100vh;
   height: 100svh;
-  height: 100dvh;
   min-height: 31.5rem;
   background: linear-gradient(180deg, rgb(var(--h2-wash)) 0%, var(--h2-bottom) 50%, var(--h2-deep) 100%);
   border-radius: 0;
