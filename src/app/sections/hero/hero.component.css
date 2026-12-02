@@ -116,10 +116,11 @@
 
 .h2-brand-name {
   font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
-  font-size: clamp(1.05rem, 2.8vh, 1.3rem);
-  font-weight: 600;
+  font-size: clamp(1.05rem, 2.8vh, 3.3rem);
+  font-weight: 800;
   letter-spacing: -.01em;
   color: var(--h2-navy);
+  margin-left: -0.5rem
 }
 
 .h2-pill {
