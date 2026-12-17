@@ -1,0 +1,43 @@
+:host {
+  display: block;
+}
+
+.gd-back {
+  margin: 0 0 8px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: #8A6A32;
+  cursor: pointer;
+}
+
+.sm-q {
+  font-weight: 700;
+  color: #0E1B33;
+  margin: 0 0 8px;
+}
+
+.sm-video {
+  width: 100%;
+  border-radius: 14px;
+  background: #000;
+}
+
+.sm-note {
+  font-size: 13px;
+  color: #5B6577;
+  margin: 0 0 8px;
+}
+
+.sm-btn {
+  padding: 9px 14px;
+  border-radius: 12px;
+  border: 0;
+  background: #0E1B33;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+}

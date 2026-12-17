@@ -14,6 +14,9 @@ import { QuizProgressService } from '../../quiz-progress.service';
 import { LearnerAPiService } from '../../learner-api.service'; import { SoilDegradationComponent } from '../topics/Agriculture/soil-degradation/soil-degradation.component';
 import { PhysicsComponent } from '../topics/Physical Sciences/physics/physics.component'; import { OralAssessmentComponent } from '../topics/Mathematics/oral-assessment/oral-assessment.component';
 import { SepediLiteratureComponent } from '../topics/sepedi-literature/sepedi-literature.component';
+import { WatchComponent } from '../study-guide/watch/watch.component';
+import { LearnComponent } from '../study-guide/learn/learn.component';
+
 
 // Stacked fraction: frac('O', 'H') shows O over H with a fraction bar
 const frac = (top: string, bottom: string) =>
@@ -26,7 +29,7 @@ const divRight = (a: string, b: string, c: string) => frac(a, frac(b, c));
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, WatchComponent, LearnComponent],
   providers: [AuthService, LearnerAPiService],
   templateUrl: './hero.component.html',
   styleUrls: ['./hero.component.css']
@@ -335,8 +338,8 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
     // Coming back from the Community page: open the popup they asked for
     this.route.queryParamMap.subscribe(p => {
       const wantsJoin = p.get('join');
-     const wantsLogin = p.get('login'); const wantsContact = p.get('contact');
-     if (!wantsJoin && !wantsLogin && !wantsContact) return;
+      const wantsLogin = p.get('login'); const wantsContact = p.get('contact');
+      if (!wantsJoin && !wantsLogin && !wantsContact) return;
       this.router.navigate([], { queryParams: { join: null, login: null, contact: null }, queryParamsHandling: 'merge', replaceUrl: true });
       if (wantsJoin) this.openJoin(); else if (wantsContact) this.openContact('whatsapp'); else this.openLogin();
     });
@@ -767,7 +770,7 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
     this.joinError = '';
     this.joinSubmitting = true;
 
-   if (this.join.cell.trim() && this.join.cell.replace(/\D/g, '').length < 10) {
+    if (this.join.cell.trim() && this.join.cell.replace(/\D/g, '').length < 10) {
       this.joinError = 'Please enter a valid cellphone number, or leave it blank.';
       this.joinSubmitting = false;
       return;
@@ -780,7 +783,7 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
       Email: this.join.email.trim(),
       SchoolName: this.join.school.trim(),
       ParentFullName: '',
-     ParentCell: '',
+      ParentCell: '',
       LearnerCell: this.join.cell.trim()
     }).subscribe({
       next: (res: any) => {
@@ -3180,8 +3183,8 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
   get isFocusTab(): boolean { return this.sampleTab === 1 || this.sampleTab === 2 || this.sampleTab === 3 || this.sampleTab === 5; }
 
   sample = {
-    videoTitle: 'Properties of numbers',
-    videoSrc: '', // put the path to a free sample lesson video here
+videoTitle: 'Operations and the BODMAS rule',
+    videoSrc: '/videos/watch1.mp4',
 
     exercise: {
       question: 'What is a variable?',
@@ -4318,7 +4321,51 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   /* ---------------- QUICK QUIZ (study guide step 4) ---------------- */
+  // kqQuestions: any[] = [
+  //   {
+  //     question: 'Which pair of expressions is always equal?',
+  //     options: ['9 − 4 and 4 − 9', '9 + 4 and 4 + 9', '9 ÷ 3 and 3 ÷ 9', '9 − 4 and 4 ÷ 9'],
+  //     correct: 1,
+  //     explanation: 'You can swap the numbers when you add or multiply, but not when you subtract or divide.'
+  //   },
+  //   {
+  //     question: 'Use the distributive property: 3(4 + 5) =',
+  //     options: ['3 × 4 + 5', '3 + 4 × 5', '3 × 4 + 3 × 5', '12 + 5'],
+  //     correct: 2,
+  //     explanation: 'The 3 multiplies both numbers in the bracket: 3 × 4 + 3 × 5 = 27.'
+  //   },
+  //   {
+  //     question: 'Which property says (2 + 3) + 4 = 2 + (3 + 4)?',
+  //     options: ['Associative property', 'Commutative property', 'Distributive property', 'Additive identity'],
+  //     correct: 0,
+  //     explanation: 'Regrouping the numbers does not change the answer. That is the associative property.'
+  //   }
+  // ];
+
+
   kqQuestions: any[] = [
+    {
+      question: 'What is 5 + 2 × 3?',
+      options: ['21', '11', '13', '30'],
+      correct: 1,
+      explanation: 'M comes before A, so multiply first: 2 × 3 = 6. Then 5 + 6 = 11. Working from left to right gives 21, which is wrong.'
+    },
+    {
+      question: 'What is (8 − 2) × 3?',
+      options: ['22', '14', '18', '6'],
+      correct: 2,
+      explanation: 'Brackets first: 8 − 2 = 6. Then 6 × 3 = 18.'
+    },
+    {
+      question: 'What is 20 − 3²?',
+      options: ['289', '11', '14', '17'],
+      correct: 1,
+      explanation: 'O comes before S, so work out 3² = 9 first. Then 20 − 9 = 11.'
+    }
+  ];
+
+  /* OLD quick quiz (properties of numbers), kept in case you want it back
+  kqQuestionsOld: any[] = [
     {
       question: 'Which pair of expressions is always equal?',
       options: ['9 − 4 and 4 − 9', '9 + 4 and 4 + 9', '9 ÷ 3 and 3 ÷ 9', '9 − 4 and 4 ÷ 9'],
@@ -4338,6 +4385,8 @@ export class HeroComponent implements OnInit, AfterViewInit, OnDestroy {
       explanation: 'Regrouping the numbers does not change the answer. That is the associative property.'
     }
   ];
+  */
+  
   kqIndex = 0;
   kqPicked: number | null = null;
   kqScore = 0;

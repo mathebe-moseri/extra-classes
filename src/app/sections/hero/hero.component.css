@@ -1595,12 +1595,6 @@
   margin: 0 0 8px;
 }
 
-.sm-video {
-  width: 100%;
-  border-radius: 14px;
-  background: #000;
-}
-
 .sm-note {
   font-size: 13px;
   color: #5B6577;
@@ -3881,18 +3875,6 @@
   color: #8A6A32;
 }
 
-.gd-back {
-  margin: 0 0 8px;
-  padding: 4px 0;
-  border: 0;
-  background: none;
-  font: inherit;
-  font-size: 13px;
-  font-weight: 700;
-  color: #8A6A32;
-  cursor: pointer;
-}
-
 /* ===== LOCKED STEPS (forced order) ===== */
 .sm-tabs button.is-locked {
   opacity: .5;
@@ -4201,3 +4183,4 @@ padding: calc(72 * var(--k)) 0 calc(56 * var(--k)); gap: 0;
   .h2 .h2-panel .h2-btn-primary svg { display: block; width: calc(20 * var(--k)); height: calc(20 * var(--k)); }
 .h2 .h2-fine { margin-top: calc(14 * var(--k)); font-size: calc(14 * var(--k)); white-space: nowrap; }
 }
+     

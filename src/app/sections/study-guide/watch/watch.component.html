@@ -1,0 +1,5 @@
+<button type="button" class="gd-back" (click)="back.emit()">‹ Study guide</button>
+<p class="sm-q">{{ title }}</p>
+<video *ngIf="src" [src]="src" controls playsinline preload="metadata" class="sm-video"></video>
+<p class="sm-note" *ngIf="!src">Sample lesson video coming soon.</p>
+<button type="button" class="sm-btn" (click)="next.emit()">Next: Learn</button>

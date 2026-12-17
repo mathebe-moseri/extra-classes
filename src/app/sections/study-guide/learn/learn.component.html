@@ -1,0 +1,248 @@
+<div class="cf-wrap" *ngIf="confetti.length" aria-hidden="true">
+  <span class="cf-piece" *ngFor="let c of confetti" [style.left.%]="c.left" [style.background]="c.color"
+    [style.width.px]="c.size" [style.height.px]="c.size * 1.6" [style.animation-delay.s]="c.delay"
+    [style.animation-duration.s]="c.duration"></span>
+</div>
+
+<div class="pr">
+
+  <!-- Resume prompt -->
+  <div *ngIf="showExResume" class="pr-center pr-resume">
+    <span class="pr-resume-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" />
+      </svg>
+    </span>
+    <p class="pr-eyebrow">Welcome back</p>
+    <h3 class="pr-h">Pick up where you left off?</h3>
+    <p class="pr-muted">You stopped at {{ exResumeWhere }}.</p>
+    <div class="pr-stack">
+      <button type="button" class="pr-btn" (click)="resumeExercise()">Resume</button>
+      <button type="button" class="pr-btn pr-btn-ghost" (click)="restartExercise()">Start from
+        beginning</button>
+      <button type="button" class="pr-link" (click)="closeExResume()">Close</button>
+    </div>
+  </div>
+
+  <!-- Lesson complete -->
+  <div *ngIf="(exStage === 'next' || exStage === 'wrap') && !showExResume" class="pr-center pr-mid">
+    <p class="pr-eyebrow pr-split">
+      <span>{{ exLesson.title }}</span>
+      <span>Lesson {{ exDoneIndex + 1 }} of {{ lessons.length }}</span>
+    </p>
+    <div class="pr-ring"><strong>{{ exDoneSectionScore }}/{{ exDoneSectionTotal }}</strong><span>correct</span>
+    </div>
+    <h3 class="pr-h pr-h-lg">{{ exDoneHeadline }}</h3>
+    <p class="pr-muted pr-narrow">{{ exDoneMessage }}</p>
+
+    <div class="pr-stats">
+      <div><strong>{{ (exDoneSectionScore / exDoneSectionTotal * 100) | number:'1.0-0'
+          }}%</strong><span>Questions right</span></div>
+      <div><strong>{{ exStreak }} {{ exStreak === 1 ? 'day' : 'days' }}</strong><span>Days in a row</span></div>
+      <div><strong>+{{ exDoneSectionScore * 10 }}</strong><span>Points earned</span></div>
+    </div>
+
+    <div class="pr-prog">
+      <p><span>Overall progress</span></p>
+      <div class="pr-bar" aria-hidden="true"><span
+          [style.width.%]="((exDoneIndex + 1) / lessons.length) * 100"></span></div>
+    </div>
+
+    <div class="pr-cta" *ngIf="exStage === 'next'">
+      <ng-container *ngIf="exDoneTier === 'perfect'">
+        <button type="button" class="pr-btn" (click)="startNextLesson()">Continue to {{ exLesson.name
+          }}</button>
+        <button type="button" class="pr-btn pr-btn-ghost" (click)="openTrial.emit()">Save progress and
+          unlock quizzes</button>
+      </ng-container>
+
+      <ng-container *ngIf="exDoneTier === 'good'">
+        <button type="button" class="pr-btn" (click)="startNextLesson()">Continue to {{ exLesson.name
+          }}</button>
+      </ng-container>
+
+      <ng-container *ngIf="exDoneTier === 'retry'">
+        <button type="button" class="pr-btn" (click)="startNextLesson()">Continue to {{ exLesson.name
+          }}</button>
+      </ng-container>
+    </div>
+
+    <div class="pr-cta" *ngIf="exStage === 'wrap'">
+      <button type="button" class="pr-btn" (click)="showOverall()">See my overall score</button>
+    </div>
+  </div>
+
+  <!-- Lesson -->
+  <div *ngIf="exStage === 'lesson' && !showExResume" class="pr-mid">
+    <p class="pr-eyebrow">{{ exLesson.title }} · Lesson {{ exSection + 1 }} of {{ lessons.length }}</p>
+    <h3 class="pr-h">{{ exLesson.name }}</h3>
+    <div class="pr-def" [innerHTML]="exLesson.definition"></div>
+    <ng-container *ngIf="exLesson.remember.length">
+      <p class="pr-eyebrow">General Rules</p>
+      <ul class="pr-rem pr-rem-bullets">
+        <li *ngFor="let r of exLesson.remember" [innerHTML]="r"></li>
+      </ul>
+    </ng-container>
+    <!-- BODMAS refresher (locked, free trial) -->
+    <div class="bd">
+      <div class="bd-panel" *ngIf="bodmasOpen">
+        <p class="bd-lock">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M6 10V8a6 6 0 1112 0v2h1a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h8V8a4 4 0 10-8 0z" />
+          </svg>
+          BODMAS lesson · Free trial
+        </p>
+        <p class="pr-muted">If you need to go back to the BODMAS rule, start your free trial to unlock it.
+          Already comfortable with it? Carry on below.</p>
+        <button type="button" class="pr-btn" (click)="openTrial.emit()">Start Free for 14
+          days</button>
+        <button type="button" class="pr-btn pr-btn-ghost" (click)="bodmasOpen = false">I’m okay,
+          continue</button>
+      </div>
+    </div>
+
+    <div class="pr-cta">
+      <button type="button" class="pr-btn" (click)="startExQuiz()">Let’s practise</button>
+    </div>
+  </div>
+
+  <!-- Questions -->
+  <div *ngIf="exStage === 'quiz' && !showExResume">
+    <p class="pr-eyebrow">{{ exLesson.title }} · {{ exLesson.name }}</p>
+    <div class="pr-bar" aria-hidden="true">
+      <span [style.width.%]="((exIndex + (exAnswered ? 1 : 0)) / exSectionTotal) * 100"></span>
+    </div>
+    <p class="pr-muted">Question {{ exIndex + 1 }} of {{ exSectionTotal }}</p>
+    <h3 class="pr-q" [innerHTML]="exQuestion.question"></h3>
+    <p class="pr-hint" *ngIf="exQuestion.multi">Select all that apply</p>
+    <p class="pr-hint" *ngIf="exQuestion.hint && !exAnswered">Hint: {{ exQuestion.hint }}</p>
+
+    <!-- One answer (A, B, C, D) -->
+    <div class="pr-opts" *ngIf="!exQuestion.multi">
+      <button type="button" class="pr-opt" *ngFor="let o of exQuestion.options; let i = index"
+        [attr.aria-pressed]="exPicked === i" [class.is-checked]="exPicked === i && !exSubmitted"
+        [class.is-right]="exSubmitted && i === exQuestion.correct"
+        [class.is-wrong]="exSubmitted && exPicked === i && i !== exQuestion.correct"
+        [class.is-dim]="exSubmitted && i !== exPicked && i !== exQuestion.correct" [disabled]="exSubmitted"
+        (click)="pickExOption(i)">
+        <span class="pr-letter">{{ ['A','B','C','D'][i] }}</span>
+        <span class="pr-txt" [innerHTML]="o"></span>
+        <span class="pr-mark ok" *ngIf="exSubmitted && i === exQuestion.correct">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+        </span>
+        <span class="pr-mark no" *ngIf="exSubmitted && exPicked === i && i !== exQuestion.correct">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </span>
+      </button>
+    </div>
+
+    <!-- Tick boxes (more than one answer) -->
+    <div class="pr-opts" *ngIf="exQuestion.multi">
+      <button type="button" class="pr-opt" *ngFor="let o of exQuestion.options; let i = index"
+        [attr.aria-pressed]="exChecked.includes(i)" [class.is-checked]="exChecked.includes(i) && !exSubmitted"
+        [class.is-right]="exSubmitted && exQuestion.answers.includes(i)"
+        [class.is-wrong]="exSubmitted && exChecked.includes(i) && !exQuestion.answers.includes(i)"
+        [class.is-dim]="exSubmitted && !exChecked.includes(i) && !exQuestion.answers.includes(i)"
+        [disabled]="exSubmitted" (click)="toggleEx(i)">
+        <span class="pr-box">
+          <svg *ngIf="exChecked.includes(i)" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+        </span>
+        <span class="pr-txt" [innerHTML]="o"></span>
+        <span class="pr-mark ok" *ngIf="exSubmitted && exQuestion.answers.includes(i)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+        </span>
+        <span class="pr-mark no"
+          *ngIf="exSubmitted && exChecked.includes(i) && !exQuestion.answers.includes(i)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </span>
+      </button>
+    </div>
+
+    <!-- Instant feedback -->
+    <div class="pr-fb" *ngIf="exAnswered" [class.is-ok]="exIsCorrect" [class.is-no]="!exIsCorrect" role="status"
+      aria-live="polite">
+      <b>{{ exIsCorrect ? 'Correct' : 'Not quite' }}</b>
+      <p [innerHTML]="exQuestion.explanation"></p>
+    </div>
+
+    <div class="pr-cta pr-cta-row" *ngIf="hasExSelection">
+      <button type="button" class="pr-info" *ngIf="!exSubmitted" (click)="submitEx()" aria-label="Check answer"
+        title="Check answer">i</button>
+      <button type="button" class="pr-btn" (click)="nextExQuestion()">{{ exNextLabel }}</button>
+    </div>
+  </div>
+
+  <!-- Results -->
+  <div *ngIf="exStage === 'done' && !showExResume" class="pr-center pr-mid">
+    <p class="pr-eyebrow">{{ exLesson.title }} · All lessons</p>
+    <div class="pr-ring"><strong>{{ exScore }}/{{ exTotal }}</strong><span>correct</span></div>
+    <h3 class="pr-h pr-h-lg">{{ exScore === exTotal ? 'Outstanding work' : exScore / exTotal >= 0.6 ? 'Well done' : 'Good effort' }}</h3>
+    <p class="pr-muted pr-narrow">
+      {{ exFinalMessage }}
+    </p>
+
+    <div class="pr-stats">
+      <div><strong>{{ (exScore / exTotal * 100) | number:'1.0-0' }}%</strong><span>Accuracy</span></div>
+      <div><strong>{{ exStreak }} {{ exStreak === 1 ? 'day' : 'days' }}</strong><span>Streak</span></div>
+      <div><strong>+{{ exXp }}</strong><span>XP</span></div>
+    </div>
+
+    <div class="pr-rv" *ngIf="exWrong.length">
+      <div class="pr-rv-card is-no">
+        <b>Not quite</b>
+        <span [innerHTML]="exWrong[exReview].question"></span>
+        <em [innerHTML]="exWrong[exReview].explanation"></em>
+      </div>
+      <div class="pr-rv-nav">
+        <button type="button" (click)="prevReview()" [disabled]="exReview === 0" aria-label="Previous question">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 6l-6 6 6 6" />
+          </svg>
+        </button>
+        <span>Mistake {{ exReview + 1 }} of {{ exWrong.length }}</span>
+        <button type="button" (click)="nextReview()" [disabled]="exReview === exWrong.length - 1"
+          aria-label="Next question">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 6l6 6-6 6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="pr-card">
+      <p class="pr-eyebrow pr-gold">Sesi Mathebe RL Premium</p>
+      <h3 class="pr-h">Unlock the full programme</h3>
+      <p class="pr-muted">Oral practice, quizzes and weekly Competitions.</p>
+      <p class="pr-muted">14 days free · No card required · R0.00 per month after your trial . Cancel anytime
+      </p>
+    </div>
+    <button type="button" class="pr-link" *ngIf="!exPerfect" (click)="restartExercise()">Try again</button>
+
+    <div class="pr-cta">
+      <button type="button" class="pr-btn" (click)="next.emit()">Next: explain it out loud</button>
+      <button type="button" class="pr-btn pr-btn-ghost" (click)="openTrial.emit()">Begin your free
+        trial</button>
+    </div>
+  </div>
+
+</div>
